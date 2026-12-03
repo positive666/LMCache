@@ -1,0 +1,27 @@
+lmcache/v1/common/request_tags.py
+  s_d6988063cfa454::t_312277143fd836 12-19,28-38
+  s_d6988063cfa454::t_820bb82c9ea55c 25-27
+  s_d6988063cfa454::t_e0aa812327ef59 1-11,20-24,39-52
+lmcache/v1/distributed/api.py
+  s_d6988063cfa454::t_820bb82c9ea55c 19
+  s_d6988063cfa454::t_d394cec2d17b62 20-22
+  s_d6988063cfa454::t_e0aa812327ef59 23-25,215
+lmcache/integration/vllm/lmcache_mp_connector.py
+  s_d6988063cfa454::t_e0aa812327ef59 100,2387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6109029e78014fc1c61debbfd17a0142f3eb2e7",
+  "prompts": {},
+  "sessions": {
+    "s_d6988063cfa454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f1cb-29bf-7ea3-8651-a9a0ec4a111b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
