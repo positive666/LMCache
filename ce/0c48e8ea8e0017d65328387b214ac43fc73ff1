@@ -1,0 +1,38 @@
+docs/source/mp/configuration.rst
+  s_d6988063cfa454::t_8452a56048939f 1192-1195
+tests/v1/test_mp_connector_kv_roles.py
+  s_d6988063cfa454::t_f100e138c481ce 439-440
+  s_d6988063cfa454::t_36f0d08135aaa4 438,441,470-473,477,487
+  s_d6988063cfa454::t_70c99a49d4767b 442-469,474-476,478-486,488-523
+docs/design/integration/vllm/mp_lookup_state.md
+  s_d6988063cfa454::t_8452a56048939f 103-115
+lmcache/integration/vllm/vllm_multi_process_adapter.py
+  s_d6988063cfa454::t_894f43a7c6199a 82-86
+  s_d6988063cfa454::t_84425fbfccd8e5 79,81,87
+  s_d6988063cfa454::t_e8a46ae47aba8c 90,1142-1144
+  s_d6988063cfa454::t_fb179466847715 77-78,80,88-89,691,1066-1067,1094-1095,1110,1113-1114,1128,1140-1141,1145-1146
+tests/v1/test_mp_nonblocking_lookup.py
+  s_d6988063cfa454::t_70c99a49d4767b 94,96,362,365-375,382-383
+  s_d6988063cfa454::t_84425fbfccd8e5 95,361,376-381
+  s_d6988063cfa454::t_894f43a7c6199a 363-364
+lmcache/integration/vllm/lmcache_mp_connector.py
+  s_d6988063cfa454::t_e8a46ae47aba8c 1524-1526,1648-1650,2409-2412,2418-2420
+  s_d6988063cfa454::t_eeef2a9dad6fba 169,1521-1523,1527-1528,1636-1647,1651,1768,1771-1773,1821,1966-1978,2408,2413-2414,2416-2417,2421-2432
+  s_d6988063cfa454::t_3af09c2927d40b 2415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ce0c48e8ea8e0017d65328387b214ac43fc73ff1",
+  "prompts": {},
+  "sessions": {
+    "s_d6988063cfa454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f1cb-29bf-7ea3-8651-a9a0ec4a111b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
