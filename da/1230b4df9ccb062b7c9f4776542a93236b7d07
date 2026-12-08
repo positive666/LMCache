@@ -1,0 +1,28 @@
+tests/v1/platform/devices/cuda/test_vmm_ipc_wrapper.py
+  s_d6988063cfa454::t_2bb3b466d3d90e 441,446,451-469
+  s_d6988063cfa454::t_930789e567877b 27,442-445,447-450
+csrc/cuda/pybind.cpp
+  s_d6988063cfa454::t_a074bb2ff2c731 23,62-65
+lmcache/v1/platform/devices/cuda/ipc_wrapper.py
+  s_d6988063cfa454::t_a074bb2ff2c731 28-29,44,131-148,685
+docs/design/v1/platform/devices/cuda/vmm_cuda_ipc.md
+  s_d6988063cfa454::t_a074bb2ff2c731 37-42
+tests/v1/platform/devices/cuda/test_cuda_ops_parity.py
+  s_d6988063cfa454::t_930789e567877b 223,225-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "da1230b4df9ccb062b7c9f4776542a93236b7d07",
+  "prompts": {},
+  "sessions": {
+    "s_d6988063cfa454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f1cb-29bf-7ea3-8651-a9a0ec4a111b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
