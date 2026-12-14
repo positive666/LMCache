@@ -1,0 +1,26 @@
+lmcache/integration/vllm/lmcache_mp_connector.py
+  s_d6988063cfa454::t_e8ec54ac8994df 1747-1758,2415-2419
+docs/source/mp/configuration.rst
+  s_d6988063cfa454::t_3730f43aabe402 1191-1197
+docs/design/integration/vllm/mp_lookup_state.md
+  s_d6988063cfa454::t_3730f43aabe402 100-104,107-111
+tests/v1/test_mp_connector_kv_roles.py
+  s_d6988063cfa454::t_41534a16959873 431-433
+  s_d6988063cfa454::t_3730f43aabe402 390,401,412-430,434-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "daf8ceb021a2c376cde6e76b57ca2795270f17aa",
+  "prompts": {},
+  "sessions": {
+    "s_d6988063cfa454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f1cb-29bf-7ea3-8651-a9a0ec4a111b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
