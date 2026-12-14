@@ -1,0 +1,32 @@
+tests/v1/test_mp_connector_kv_roles.py
+  s_d6988063cfa454::t_8c094d4942a379 269-280,284,310-317,322,351-355,357-358,360-372,375-378,384
+  s_d6988063cfa454::t_3d974afc7f5048 281-283
+  s_d6988063cfa454::t_0ee5c668e6ffc9 265-268,285,289,340,344-345
+  s_d6988063cfa454::t_482c84894f9ca4 254,259-262,356,359,373-374,379-383,385-425
+  s_d6988063cfa454::t_296313b12fd54c 255-258,263-264,286-288,290-309,318-321,323-339,341-343,346-350,426-429
+docs/design/integration/vllm/mp_lookup_state.md
+  s_d6988063cfa454::t_5d94405c5cfb3a 110-111,118,127
+  s_d6988063cfa454::t_fcb74ef68e675b 112-117,119-126
+lmcache/integration/vllm/lmcache_mp_connector.py
+  s_d6988063cfa454::t_c779c545410da0 762-775,1509-1510,1520-1524,1567-1573,1747-1748,2314-2315,2359-2393
+  s_d6988063cfa454::t_f76ba4b8e6e1b8 5,101,161-170,647,757-761,2394-2408,2415-2416
+docs/source/mp/configuration.rst
+  s_d6988063cfa454::t_5d94405c5cfb3a 1189-1190
+  s_d6988063cfa454::t_fcb74ef68e675b 1191-1197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "264cf6bbfe0f7dc91b5e4ebd5ed011a3f3cf4dc7",
+  "prompts": {},
+  "sessions": {
+    "s_d6988063cfa454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f1cb-29bf-7ea3-8651-a9a0ec4a111b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
