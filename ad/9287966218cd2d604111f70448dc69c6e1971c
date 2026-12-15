@@ -1,0 +1,16 @@
+lmcache/v1/common/identity.py
+  h_5da81f0cb6051e 83-84,90,107-115
+tests/v1/test_cache_identity.py
+  h_5da81f0cb6051e 6,63-67,71,78-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad9287966218cd2d604111f70448dc69c6e1971c",
+  "prompts": {},
+  "humans": {
+    "h_5da81f0cb6051e": {
+      "author": "Cheng Rui <286040359@qq.com>"
+    }
+  }
+}
