@@ -1,0 +1,16 @@
+lmcache/v1/distributed/storage_controllers/eviction_controller.py
+  h_ed9443f8f568be 35-36,195,198-206
+tests/v1/distributed/storage_controllers/test_eviction_extra_logging.py
+  h_ed9443f8f568be 3,12,16,25-26,132-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b962e5847752179fa033e59af82ff36c65e4e19",
+  "prompts": {},
+  "humans": {
+    "h_ed9443f8f568be": {
+      "author": "ChengRui <286040359@qq.com>"
+    }
+  }
+}
