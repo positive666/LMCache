@@ -1,0 +1,23 @@
+docs/design/integration/vllm/hybrid-kv-cache-groups.md
+  s_04e061724c788b::t_978fef15baf292 222-236
+lmcache/integration/vllm/lmcache_mp_connector.py
+  s_04e061724c788b::t_66811a57eaf2bb 756-766,2099-2107
+tests/integration/vllm/test_mp_connector_kv_roles.py
+  s_04e061724c788b::t_1890f3b4fa30ef 1766-1832
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bdfe1a909e8d74a938582c7b4d45cc9966f36843",
+  "prompts": {},
+  "sessions": {
+    "s_04e061724c788b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "s_04e061724c788b",
+        "model": "unknown"
+      },
+      "human_author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}
