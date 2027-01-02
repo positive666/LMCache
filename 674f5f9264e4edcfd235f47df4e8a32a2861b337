@@ -1,0 +1,16 @@
+lmcache/integration/vllm/vllm_multi_process_adapter.py
+  h_4c87c895b3d1e2 740,825-840,894-896,908
+tests/integration/vllm/test_vllm_mp_adapter.py
+  h_4c87c895b3d1e2 236-239,522-562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "674f5f9264e4edcfd235f47df4e8a32a2861b337",
+  "prompts": {},
+  "humans": {
+    "h_4c87c895b3d1e2": {
+      "author": "Rui Rui4 Cheng <chengrui4@lenovo.com>"
+    }
+  }
+}

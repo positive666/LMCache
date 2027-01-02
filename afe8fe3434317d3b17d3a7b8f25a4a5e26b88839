@@ -1,0 +1,2042 @@
+.buildkite/coordinator_controllers/run.sh
+  h_ed9443f8f568be 34-35
+.buildkite/k3_harness/resolve-pinned-sglang.sh
+  h_ed9443f8f568be 92
+.buildkite/k3_harness/resolve-pinned-vllm.sh
+  h_ed9443f8f568be 95-105
+.buildkite/k3_harness/setup-env.sh
+  h_ed9443f8f568be 15,40-42,96,108-113,122,229,250,259-260,303-320
+.buildkite/k3_harness/setup-lmcache-only-env.sh
+  h_ed9443f8f568be 41-42
+.buildkite/k3_harness/setup-sglang-client-wheel-env.sh
+  h_ed9443f8f568be 1-32
+.buildkite/k3_harness/setup-sglang-env.sh
+  h_ed9443f8f568be 12,66-67
+.buildkite/k3_tests/amd/rocm10-mp-stress-container.sh
+  h_ed9443f8f568be 19
+.buildkite/k3_tests/amd/run-unit-tests.sh
+  h_ed9443f8f568be 34-35,43-47,49
+.buildkite/k3_tests/common_scripts/helpers.sh
+  h_ed9443f8f568be 209-223
+.buildkite/k3_tests/common_scripts/path-filter.sh
+  h_ed9443f8f568be 360-362
+.buildkite/k3_tests/multiprocess/README.md
+  h_ed9443f8f568be 33,37,88,147,310,323
+.buildkite/k3_tests/multiprocess/pipeline.yml
+  h_ed9443f8f568be 5-6,34,49,221,256-270,471-473,481,508,647,651-654,656-661,685-686,702,720-721
+.buildkite/k3_tests/multiprocess/run.sh
+  h_ed9443f8f568be 7,10,15
+.buildkite/k3_tests/multiprocess/scripts/cleanup.sh
+  h_ed9443f8f568be 38,40-42
+.buildkite/k3_tests/multiprocess/scripts/engines/README.md
+  h_ed9443f8f568be 19,33-36
+.buildkite/k3_tests/multiprocess/scripts/engines/sglang.sh
+  h_ed9443f8f568be 8,55-59,142-146,155-158,169-172
+.buildkite/k3_tests/multiprocess/scripts/engines/vllm.sh
+  h_ed9443f8f568be 8,183,197-198
+.buildkite/k3_tests/multiprocess/scripts/launch-processes.sh
+  h_ed9443f8f568be 31-40,113-131,145-146
+.buildkite/k3_tests/multiprocess/scripts/run-single-test.sh
+  h_ed9443f8f568be 6-8,63,126-144,167,208,211,250-255
+.buildkite/k3_tests/multiprocess/scripts/wait-for-servers.sh
+  h_ed9443f8f568be 31,186,193-200,206
+.buildkite/k3_tests/multiprocess/scripts/workload-discovery.sh
+  h_ed9443f8f568be 64
+.buildkite/k3_tests/multiprocess/scripts/workloads/README.md
+  h_ed9443f8f568be 18-24,36-43,80-101
+.buildkite/k3_tests/multiprocess/scripts/workloads/common/multi-chunk-size.sh
+  h_ed9443f8f568be 1-216
+.buildkite/k3_tests/multiprocess/scripts/workloads/common/restart-recovery.sh
+  h_ed9443f8f568be 2,7,15,17,39-40,70-73,75-78,81-87,89-100,102-107,109,112-121,123-161,164-174,176-197,199-203,205-207,211-222,225-247,249-252,255-257,259
+.buildkite/k3_tests/multiprocess/scripts/workloads/sglang/client-wheel.sh
+  h_ed9443f8f568be 1-338
+.buildkite/k3_tests/multiprocess/scripts/workloads/verification/heartbeat-gap.py
+  h_ed9443f8f568be 1-170
+.buildkite/k3_tests/multiprocess/scripts/workloads/verification/l1-round-trip-verification.sh
+  h_ed9443f8f568be 10-12,14,16,27-64,66,78,103-104,188-241
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/client-wheel.sh
+  h_ed9443f8f568be 1-201
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/fault-tolerance.sh
+  h_ed9443f8f568be 7,9,16,50,53,55-89,98-102,107,115,117-118,121-123,126,128-130,132-145,159,175-181,197-199,201-203,205-321,323,335,356-357
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/hma_bit_correctness.py
+  h_ed9443f8f568be 182,189
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/kimi-linear-tp.sh
+  h_ed9443f8f568be 23-27,40,46-47,51,67,140,159,162-166
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/kimi_linear_tp_verify.py
+  h_ed9443f8f568be 1-203
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/mp-autostart-tp2.sh
+  h_ed9443f8f568be 134-136
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/p2p.sh
+  h_ed9443f8f568be 7-8
+.buildkite/k3_tests/multiprocess/scripts/workloads/vllm/preemption-correctness.sh
+  h_ed9443f8f568be 71-75
+.buildkite/k3_tests/multiprocess/smoke-pipeline.yml
+  h_ed9443f8f568be 41,45,52-84,88,94,98,104,108,114,118,141
+.buildkite/k3_tests/multiprocess/split_manifest.yaml
+  h_ed9443f8f568be 22-29,35-36,42-43,49-50,56-57,63-64,99,105-106,113,120,127,141-148,155,158-159
+.buildkite/k3_tests/musa/BK_WEB_SETUP.md
+  h_ed9443f8f568be 42
+.buildkite/k3_tests/musa/run-in-container.sh
+  h_ed9443f8f568be 51
+.buildkite/k3_tests/musa/run.sh
+  h_ed9443f8f568be 241-242,280-281,286-288,291,297
+.buildkite/k3_tests/rbln/run.sh
+  h_ed9443f8f568be 19
+.buildkite/k3_tests/unit/pipeline.yml
+  h_ed9443f8f568be 2,8-34
+.buildkite/k3_tests/unit/run.sh
+  h_ed9443f8f568be 3,12-19
+.buildkite/k3_tests/weekly/README.md
+  h_ed9443f8f568be 10-11,13-14,27-30,75-77,81-85
+.buildkite/k3_tests/weekly/manifest-amd.json
+  h_ed9443f8f568be 1-29
+.buildkite/k3_tests/weekly/manifest-rbln.json
+  h_ed9443f8f568be 1-25
+.buildkite/k3_tests/weekly/manifest-xpu.json
+  h_ed9443f8f568be 1-52
+.buildkite/k3_tests/weekly/manifest.json
+  h_ed9443f8f568be 48
+.buildkite/k3_tests/xpu/multiprocess/pipeline.yml
+  h_ed9443f8f568be 327-328
+.buildkite/k3_tests/xpu/unittests/BK_WEB_SETUP.md
+  h_ed9443f8f568be 81-82
+.buildkite/k3_tests/xpu/unittests/run.sh
+  h_ed9443f8f568be 67-68,91-95
+.buildkite/metax/common-setup.sh
+  h_ed9443f8f568be 75-76
+.buildkite/metax/run-smoke-tests.sh
+  h_ed9443f8f568be 20,22-27,30-47
+.buildkite/metax/run-unit-tests.sh
+  h_ed9443f8f568be 23,25,27,29-32
+.buildkite/pipelines/unit-tests.steps.yml
+  h_ed9443f8f568be 25-26
+.buildkite/scripts/amd-vllm-bench-container.sh
+  h_ed9443f8f568be 50
+.buildkite/scripts/multiprocessing-test/run-mp-test.sh
+  h_ed9443f8f568be 24
+.buildkite/scripts/multiprocessing-test/test-launch.sh
+  h_ed9443f8f568be 26
+.claude/skills/bench-quality/SKILL.md
+  h_ed9443f8f568be 50-53,347
+.claude/skills/create-pr-explainer/SKILL.md
+  h_ed9443f8f568be 3,9,21-38,56,65-81,89,101-113,126-141,143,152,154-157,159,161-163
+.claude/skills/create-pr-explainer/assets/guide.html
+  h_ed9443f8f568be 1-137
+.claude/skills/create-pr-explainer/scripts/check_guide.py
+  h_ed9443f8f568be 1-173
+.claude/skills/create-pr/SKILL.md
+  h_ed9443f8f568be 78,80-82,109,121-124
+.claude/skills/hybrid-benchmarking/SKILL.md
+  h_ed9443f8f568be 140-143
+.github/PULL_REQUEST_TEMPLATE.md
+  h_ed9443f8f568be 10-15,56-59
+.github/deprecated-modules.toml
+  h_ed9443f8f568be 1-24
+.github/scripts/build_client_wheel.sh
+  h_ed9443f8f568be 1-41
+.github/scripts/build_musa_wheel.sh
+  h_ed9443f8f568be 89,94,109
+.github/scripts/build_rbln_wheel.sh
+  h_ed9443f8f568be 6-7,59
+.github/scripts/build_rocm_torch210_wheel.sh
+  h_ed9443f8f568be 51
+.github/scripts/build_rocm_wheel.sh
+  h_ed9443f8f568be 51-52,71
+.github/scripts/build_xpu_wheel.sh
+  h_ed9443f8f568be 65-66,73
+.github/scripts/cpu_device_test.sh
+  h_ed9443f8f568be 16,37,39,53,56,89
+.github/scripts/cpu_server_bench_test.sh
+  h_ed9443f8f568be 15,22,32,60,89,148
+.github/scripts/cpu_vllm_e2e_test.sh
+  h_ed9443f8f568be 17
+.github/scripts/deprecated_pr_guard.py
+  h_ed9443f8f568be 1-471
+.github/scripts/install_lmcache_cpu.sh
+  h_ed9443f8f568be 9-12,26-49,51-53,55-57
+.github/scripts/nightly-aggregate-vllm-verify.sh
+  h_ed9443f8f568be 64
+.github/scripts/pin-tested-vllm.sh
+  h_ed9443f8f568be 156
+.github/scripts/run-cpu-e2e-validation.sh
+  h_ed9443f8f568be 20,95,145,193-196,204-206,209,352-354,396,403,420-423,473-474,614-622,672,674,676-691,734-745,903-905,960-1050,1058,1062
+.github/scripts/smoke_client_wheel.py
+  h_ed9443f8f568be 1-75
+.github/scripts/validate_rocm_torch210_wheel.py
+  h_ed9443f8f568be 98,101-102,104,107-109,111-112,114,117-139,164-168
+.github/workflows/aerospike_integration.yml
+  h_ed9443f8f568be 13,25,88-89,139
+.github/workflows/build_client_artifacts.yml
+  h_ed9443f8f568be 1-150
+.github/workflows/build_cpu_artifacts.yml
+  h_ed9443f8f568be 5-7,10,12-16,25,27-28,32-34,55,58-59,82-86,96-97,104-107,129-132,150-160,166-292
+.github/workflows/build_main_artifacts.yml
+  h_ed9443f8f568be 80-83
+.github/workflows/build_rocm_artifacts.yml
+  h_ed9443f8f568be 125-128
+.github/workflows/build_xpu_artifacts.yml
+  h_ed9443f8f568be 119-125
+.github/workflows/cpu_device.yml
+  h_ed9443f8f568be 63-65,78,102,111,115-117,169-170,192-198,368-369,374
+.github/workflows/deprecated_module_guard.yml
+  h_ed9443f8f568be 1-112
+.github/workflows/pr_full_build.yml
+  h_ed9443f8f568be 70-76
+.github/workflows/publish.yml
+  h_ed9443f8f568be 59,62-63,70,72-73,106-113,120-127,228,239,260-265,306-345,353,366,387-392,442-484
+.github/workflows/sync_torch_version.yml
+  h_ed9443f8f568be 114-120,144-145,147,166,172-173
+.github/workflows/test.yml
+  h_ed9443f8f568be 40-63,70,72,107-110,113,119-123,129,141-142,184-188,263,282-293,369,408,411
+.github/workflows/weekly_device_build.yml
+  h_ed9443f8f568be 1-71
+.github/workflows/weekly_full_build.yml
+  h_ed9443f8f568be 3-7,9-11,14-15,17-28,38-39,42,82-87,89-108
+.github/workflows/weekly_full_build_amd.yml
+  h_ed9443f8f568be 1-22
+.github/workflows/weekly_full_build_cuda.yml
+  h_ed9443f8f568be 1-22
+.github/workflows/weekly_full_build_rbln.yml
+  h_ed9443f8f568be 1-22
+.github/workflows/weekly_full_build_xpu.yml
+  h_ed9443f8f568be 1-22
+.pre-commit-config.yaml
+  h_ed9443f8f568be 28-34,110,128-139
+AGENTS.md
+  h_ed9443f8f568be 38,43-46,59,98,109-111,133-135,159-164
+CONTRIBUTING.md
+  h_ed9443f8f568be 131,133-134,142-145,149-150,159-160,170,172,273
+MANIFEST.in
+  h_ed9443f8f568be 10-15
+benchmarks/long_doc_qa/long_doc_qa.py
+  h_ed9443f8f568be 751
+benchmarks/microbenchmark/request_snapshot.py
+  h_ed9443f8f568be 1-302
+csrc/ascend/CMakeLists.txt
+  h_ed9443f8f568be 1-106
+csrc/ascend/completion_recorder.cpp
+  h_ed9443f8f568be 1-63
+csrc/ascend/completion_recorder.h
+  h_ed9443f8f568be 1-48
+csrc/ascend/event_recorder.cpp
+  h_ed9443f8f568be 1-109
+csrc/ascend/event_recorder.h
+  h_ed9443f8f568be 1-72
+csrc/ascend/kernels/.clang-format
+  h_ed9443f8f568be 1-9
+csrc/ascend/kernels/CMakeLists.txt
+  h_ed9443f8f568be 1-16
+csrc/ascend/kernels/ascendc_with_def.cmake
+  h_ed9443f8f568be 1-440
+csrc/ascend/kernels/kernels/multi_layer/block_transfer_layout.h
+  h_ed9443f8f568be 1-60
+csrc/ascend/kernels/kernels/multi_layer/multi_layer_block_mem_kernels.cpp
+  h_ed9443f8f568be 1-327
+csrc/ascend/kernels/kernels/multi_layer/multi_layer_block_mem_kernels.h
+  h_ed9443f8f568be 1-56
+csrc/ascend/kernels/npu_lib.cmake
+  h_ed9443f8f568be 1-15
+csrc/ascend/managed_mem.cpp
+  h_ed9443f8f568be 1-396
+csrc/ascend/managed_mem.h
+  h_ed9443f8f568be 1-78
+csrc/ascend/mem_alloc.cpp
+  h_ed9443f8f568be 1-101
+csrc/ascend/mem_alloc.h
+  h_ed9443f8f568be 1-18
+csrc/ascend/mp_mem_kernels.cpp
+  h_ed9443f8f568be 1-713
+csrc/ascend/mp_mem_kernels.h
+  h_ed9443f8f568be 1-70
+csrc/ascend/pybind.cpp
+  h_ed9443f8f568be 1-117
+csrc/ascend/utils.cmake
+  h_ed9443f8f568be 1-27
+csrc/cuda/mem_alloc.cpp
+  h_ed9443f8f568be 1,3-5,8,26-140,154-188,194-208,211,219,226-227,299,314-315,345-347,349,357-358,360
+csrc/cuda/mem_alloc.h
+  h_ed9443f8f568be 28-32
+csrc/cuda/mem_kernels.cu
+  h_ed9443f8f568be 182-183
+csrc/cuda/mp_mem_kernels_detail.cuh
+  h_ed9443f8f568be 7-14,52-55,168-194,250-251,253,269,325-342,344,365-366,371-376,379-422,433-434,436-437,440,442-443
+csrc/cuda/pybind.cpp
+  h_ed9443f8f568be 19-24,28-49,53-62,136
+csrc/engine_kv_format.h
+  h_ed9443f8f568be 297
+csrc/storage_backends/README.md
+  h_ed9443f8f568be 132,134-136,292-293
+csrc/storage_backends/connector_base.h
+  h_ed9443f8f568be 41-42,167,312-319,351-352,354-355
+csrc/storage_backends/connector_interface.h
+  h_ed9443f8f568be 95-96
+csrc/storage_backends/connector_pybind_utils.h
+  h_ed9443f8f568be 151
+csrc/storage_backends/connector_types.h
+  h_ed9443f8f568be 33-40,59
+csrc/storage_backends/fs/connector.cpp
+  h_ed9443f8f568be 112-114,116,250-251,255-259,270-271
+csrc/storage_backends/fs/connector.h
+  h_ed9443f8f568be 69-72,88-89
+csrc/storage_backends/fs/pybind.cpp
+  h_ed9443f8f568be 19-21
+csrc/storage_backends/hf3fs/connector.cpp
+  h_ed9443f8f568be 170-172,189-190,246-247,251-253,633-634,636-637,645,649,758-761,797-798
+csrc/storage_backends/hf3fs/connector.h
+  h_ed9443f8f568be 161-162
+csrc/storage_backends/keys.h
+  h_ed9443f8f568be 4,27-109,183-191
+csrc/storage_backends/raw_block/CMakeLists.txt
+  h_ed9443f8f568be 1-216
+csrc/storage_backends/raw_block/README.md
+  h_ed9443f8f568be 1-272
+csrc/storage_backends/raw_block/build_spdk.sh
+  h_ed9443f8f568be 1-146
+csrc/storage_backends/raw_block/spdk.cpp
+  h_ed9443f8f568be 1-1349
+csrc/storage_backends/raw_block/spdk.hpp
+  h_ed9443f8f568be 1-547
+csrc/sycl/mem_kernels_sycl.cpp
+  h_ed9443f8f568be 89-90,116
+csrc/sycl/mem_kernels_sycl.h
+  h_ed9443f8f568be 10,36-61
+csrc/sycl/mp_mem_kernels_sycl.cpp
+  h_ed9443f8f568be 43-52,60-62,70,72-73,155-159,161-162,164,167,169-171,173-175,180-250,263,274-275,286-331,333-365,368-395
+csrc/sycl/pybind_sycl.cpp
+  h_ed9443f8f568be 8,15,38-78,152-177
+csrc/sycl/stream_recorders_sycl.cpp
+  h_ed9443f8f568be 1-250
+csrc/sycl/stream_recorders_sycl.h
+  h_ed9443f8f568be 1-59
+csrc/sycl/transfer_plan_types_sycl.h
+  h_ed9443f8f568be 1-39
+docker/Dockerfile
+  h_ed9443f8f568be 100-101,111-113,132,162-164
+docker/Dockerfile.rocm
+  h_ed9443f8f568be 91,93-95,124,127-128
+docker/Dockerfile.rocm-lightweight
+  h_ed9443f8f568be 13-17,29
+docker/Dockerfile.sglang
+  h_ed9443f8f568be 36-40,55,70-83
+docker/Dockerfile.standalone
+  h_ed9443f8f568be 60,63-64,138-139
+docker/README.md
+  h_ed9443f8f568be 184,194-195
+docs/coding_standards.md
+  h_ed9443f8f568be 160-181
+docs/design/ARCHITECTURE_MULTI_HARDWARE.md
+  h_ed9443f8f568be 42
+docs/design/MODULE_DEPENDENCIES.md
+  h_ed9443f8f568be 1-87
+docs/design/cli/commands.md
+  h_ed9443f8f568be 102-103,326,387-388
+docs/design/cli/commands/bench/quality_bench/bench-quality.md
+  h_ed9443f8f568be 71-76
+docs/design/cli/commands/describe.md
+  h_ed9443f8f568be 24,161-167,178-186,202-218,229-230,238-249,268,272,282,298-339,352,378,382,399,407,411,418,426,435
+docs/design/cli/commands/kvcache-command.md
+  h_ed9443f8f568be 232-233
+docs/design/cli/commands/ping.md
+  h_ed9443f8f568be 80,205
+docs/design/cli/framework-and-metrics.md
+  h_ed9443f8f568be 402-452
+docs/design/integration/sglang/lmcache-unified-radix-cache.md
+  h_ed9443f8f568be 138-150,169,173-181,218-222
+docs/design/integration/tensorrt_llm/README.md
+  h_ed9443f8f568be 7,10-12,20-24,41-42,62
+docs/design/integration/vllm/hybrid-kv-cache-groups.md
+  h_ed9443f8f568be 90,155-161,244-247
+docs/design/integration/vllm/kv_cache_group_edits.md
+  h_ed9443f8f568be 116-122,226-227,266,272-274
+docs/design/integration/vllm/lazy_offload.md
+  h_ed9443f8f568be 394-404
+docs/design/integration/vllm/mp-autostart.md
+  h_ed9443f8f568be 19,57-58,61-62,84-89,111-112
+docs/design/integration/vllm/mp_load_event.md
+  h_ed9443f8f568be 1-71
+docs/design/integration/vllm/mp_lookup_state.md
+  h_ed9443f8f568be 93-94,115-120
+docs/design/integration/vllm/mp_sleep_mode.md
+  h_ed9443f8f568be 102,105
+docs/design/integration/vllm/multimodal_cache_keying.md
+  h_ed9443f8f568be 51-67,136,140-144
+docs/design/integration/vllm/request_snapshot.md
+  h_ed9443f8f568be 1-43
+docs/design/sdk/context.md
+  h_ed9443f8f568be 17,50
+docs/design/sdk/qringbuffer.md
+  h_ed9443f8f568be 7-11
+docs/design/security/api_key_authentication.md
+  h_ed9443f8f568be 42,44-45,58-61
+docs/design/v1/distributed/l1_manager/l1-manager-types.md
+  h_ed9443f8f568be 95-96,123-129,144-145,159
+docs/design/v1/distributed/l1_manager/staging-and-write-tags.md
+  h_ed9443f8f568be 106-107
+docs/design/v1/distributed/l1_manager_interface.md
+  h_ed9443f8f568be 16-17,69
+docs/design/v1/distributed/l2_adapters/gdr_peer_l2_adapter.md
+  h_ed9443f8f568be 1-100
+docs/design/v1/distributed/l2_adapters/l2_eviction.md
+  h_ed9443f8f568be 193-196,226-229
+docs/design/v1/distributed/l2_adapters/l2_per_user_quota.md
+  h_ed9443f8f568be 493-498,858
+docs/design/v1/distributed/l2_adapters/nixl_store.md
+  h_ed9443f8f568be 154,203-204,271-291
+docs/design/v1/distributed/l2_adapters/p2p_l2_adapter.md
+  h_ed9443f8f568be 35-39,63-68,90,120-143,241-242
+docs/design/v1/distributed/l2_adapters/raw_block.md
+  h_ed9443f8f568be 10-16,30-48,125-127,161-171,217-221,279-306,318
+docs/design/v1/distributed/l2_adapters/valkey.md
+  h_ed9443f8f568be 377,379-380,383
+docs/design/v1/distributed/l2_adapters/valkey_rdma.md
+  h_ed9443f8f568be 262,268
+docs/design/v1/distributed/memory_manager/device-dax-l1.md
+  h_ed9443f8f568be 33,323
+docs/design/v1/distributed/memory_tags.md
+  h_ed9443f8f568be 4,16-20,63-68,111-112
+docs/design/v1/distributed/storage_controllers/prefetch_controller.md
+  h_ed9443f8f568be 73,90-96,105-106,119-147,154-156,304-305,314-317,329-332,334-335
+docs/design/v1/distributed/storage_manager.md
+  h_ed9443f8f568be 5-7,63-71,84-85,101-102,105-109,129-133
+docs/design/v1/distributed/transfer_channel/overall.md
+  h_ed9443f8f568be 192-193
+docs/design/v1/gpu_connector/layout-invariant.md
+  h_ed9443f8f568be 72-73,90-91,132,212
+docs/design/v1/memory_orchestrator/memory_orchestrator.md
+  h_ed9443f8f568be 104-105
+docs/design/v1/mp_coordinator/README.md
+  h_ed9443f8f568be 116-120,156,340-341
+docs/design/v1/mp_coordinator/blend_index.md
+  h_ed9443f8f568be 22-24
+docs/design/v1/mp_coordinator/cache_events.md
+  h_ed9443f8f568be 146-148
+docs/design/v1/mp_coordinator/l2_prefetch.md
+  h_ed9443f8f568be 18-19,30-36,49-50,53-54,61-78
+docs/design/v1/mp_coordinator/usage_and_eviction.md
+  h_ed9443f8f568be 249-252
+docs/design/v1/mp_coordinator/views/key_directory.md
+  h_ed9443f8f568be 212-223
+docs/design/v1/mp_observability/EVENTS.md
+  h_ed9443f8f568be 208,321
+docs/design/v1/mp_observability/METRICS.md
+  h_ed9443f8f568be 31,155,298
+docs/design/v1/mp_observability/README.md
+  h_ed9443f8f568be 1-227
+docs/design/v1/mp_observability/errors.md
+  h_ed9443f8f568be 12
+docs/design/v1/mp_observability/trace.md
+  h_ed9443f8f568be 32,39,494,499
+docs/design/v1/multiprocess/device_ipc_wrapper_design.md
+  h_ed9443f8f568be 29,39,44,46,85,97
+docs/design/v1/multiprocess/engine_driven_transfer_design.md
+  h_ed9443f8f568be 163,222-224,228-232,235,294-295
+docs/design/v1/multiprocess/http_api_extension.md
+  h_ed9443f8f568be 161
+docs/design/v1/multiprocess/kv_event_subscriber.md
+  h_ed9443f8f568be 79-82
+docs/design/v1/multiprocess/lmcache_driven_transfer_copy_paths.md
+  h_ed9443f8f568be 10-18,32,48-200,202-211,231-235,243-244,253-254,271-274,277-278,285-295,301-303,307-310,313,316-319,357,415,458,464-482
+docs/design/v1/multiprocess/modules/apc_covered_lookup.md
+  h_ed9443f8f568be 26-30
+docs/design/v1/multiprocess/modules/blend.md
+  h_ed9443f8f568be 39-41
+docs/design/v1/multiprocess/modules/kv_events.md
+  h_ed9443f8f568be 52-76
+docs/design/v1/multiprocess/modules/sparse_null_policy.md
+  h_ed9443f8f568be 70-71
+docs/design/v1/multiprocess/mp_runtime_plugin.md
+  h_ed9443f8f568be 66,75,192
+docs/design/v1/multiprocess/multi_chunk_size.md
+  h_ed9443f8f568be 5-8,28,30-31,38,49-51,55-57,285-289,299-302,304-308,318,320
+docs/design/v1/multiprocess/multi_l1_transfer.md
+  h_ed9443f8f568be 1-199
+docs/design/v1/multiprocess/plugin_modules/qstore.md
+  h_ed9443f8f568be 61-64
+docs/design/v1/multiprocess/raw_cuda_ipc.md
+  h_ed9443f8f568be 34-41
+docs/design/v1/multiprocess/transport/request_transport.md
+  h_ed9443f8f568be 21-23,31,36-41,43,77-78,81,85-90,94,105-114,127-128,141-142,152,206,254-256,259,278,292,294-295,310
+docs/design/v1/multiprocess/unfull_chunk.md
+  h_ed9443f8f568be 35,50-52,119-120,124-129,132,209-210,218-227,234-282,318-326,402-427,456-457,473-512,516-517,531-542
+docs/design/v1/multiprocess/worker_liveness.md
+  h_ed9443f8f568be 62,92,121,125,133-135,148-158,160-162,167-190,203-208,221
+docs/design/v1/package_boundaries.md
+  h_ed9443f8f568be 72-89,92-100
+docs/design/v1/platform/base/event_ipc_abstraction.md
+  h_ed9443f8f568be 113,139-147
+docs/design/v1/platform/device-plugin-architecture.md
+  h_ed9443f8f568be 92-121,128-130,143-147,165
+docs/design/v1/platform/device_ops_design.md
+  h_ed9443f8f568be 26,62-69,200,302-333,460-466,500-510,521-531,543
+docs/design/v1/platform/devices/cuda/ipc_wrapper.md
+  h_ed9443f8f568be 21-32
+docs/design/v1/platform/devices/cuda/vmm_cuda_ipc.md
+  h_ed9443f8f568be 206
+docs/design/v1/platform/devices/gcu/README.md
+  h_ed9443f8f568be 5-7,17,48-49,65
+docs/design/v1/platform/devices/npu/README.md
+  h_ed9443f8f568be 4-8,14,16,18-41
+docs/design/v1/platform/devices/npu/block_transfer_contract.md
+  h_ed9443f8f568be 1-191
+docs/design/v1/platform/devices/rocm/host_event_wait.md
+  h_ed9443f8f568be 1-103
+docs/design/v1/platform/event_notifier.md
+  h_ed9443f8f568be 186
+docs/source/_static/custom.css
+  h_ed9443f8f568be 1-9
+docs/source/cli/bench.rst
+  h_ed9443f8f568be 172-177,1124,1130-1135,1170-1175,1221,1223-1227,1398-1404,2329-2333,2726-2728,2730-2732,2782
+docs/source/cli/coordinator.rst
+  h_ed9443f8f568be 56-58,96-105
+docs/source/cli/describe.rst
+  h_ed9443f8f568be 31-37,95-101,125-131,142-148,152-155,169-177,195-197,229-236
+docs/source/cli/index.rst
+  h_ed9443f8f568be 54,94-132
+docs/source/cli/kvcache.rst
+  h_ed9443f8f568be 79-82
+docs/source/cli/query.rst
+  h_ed9443f8f568be 27-29,43,483-486
+docs/source/cli/quota.rst
+  h_ed9443f8f568be 68-71,119-122,198-201,249-252
+docs/source/cli/server.rst
+  h_ed9443f8f568be 4-8,50,52,58-61,81
+docs/source/cli/trace.rst
+  h_ed9443f8f568be 199-202,213-214
+docs/source/client/index.rst
+  h_ed9443f8f568be 194-195,203-208
+docs/source/developer_guide/extending_http_api.rst
+  h_ed9443f8f568be 111
+docs/source/developer_guide/extending_lmcache/adding_a_new_device_backend.rst
+  h_ed9443f8f568be 516-523,564-570
+docs/source/developer_guide/extending_lmcache/native_connectors.rst
+  h_ed9443f8f568be 111,113-116,602
+docs/source/developer_guide/extending_lmcache/server_modules.rst
+  h_ed9443f8f568be 22-23,28,38,179-181,204,257
+docs/source/developer_guide/extending_lmcache/storage_plugins.rst
+  h_ed9443f8f568be 71-77
+docs/source/getting_started/benchmarking.rst
+  h_ed9443f8f568be 57-58
+docs/source/getting_started/installation.rst
+  h_ed9443f8f568be 234-238,418-435
+docs/source/getting_started/quickstart.rst
+  h_ed9443f8f568be 36,55-56,88-90,181-183,215,349-352
+docs/source/index.rst
+  h_ed9443f8f568be 128
+docs/source/kv_cache_optimizations/cacheblend.rst
+  h_ed9443f8f568be 22-27
+docs/source/llms.txt
+  h_ed9443f8f568be 66
+docs/source/mp/chunk_size_negotiation.rst
+  h_ed9443f8f568be 1-2,4-8,10-27,29-31,33,35-44,46-63,65-66,68-97,102-144,149-150,153-155,162-163
+docs/source/mp/configuration.rst
+  h_ed9443f8f568be 72-73,90-92,204,214-218,331-334,381-390,479-484,528-529,603-604,609-620,630-632,681-706,708-711,751-791,803-804,808-810,814-821,1037-1038,1102-1103,1107-1109,1118,1194-1198,1202-1207,1223-1231,1246-1248,1271-1276,1290-1295,1301,1305-1308,1449-1477,1490-1491,1552,1558-1560,1563-1564,1566-1568
+docs/source/mp/coordinator.rst
+  h_ed9443f8f568be 78-80,135-144,398-402,1200-1207,1215-1216,1230-1236,1239-1240,1243-1244,1247-1249,1273,1280-1293,1316-1331,1393-1395,1400-1410,1428-1430,1441-1442,1457-1462,1470-1471,1539-1540,1603,1605-1608,1612-1622,1629-1637,1642-1643,1649-1654
+docs/source/mp/deployment.rst
+  h_ed9443f8f568be 365
+docs/source/mp/frontend_dashboard.rst
+  h_ed9443f8f568be 247-271
+docs/source/mp/http_api.rst
+  h_ed9443f8f568be 5-6,56-61,771-774,961-967,982-987,990-991,994-995,998-999,1025-1042,1055-1062
+docs/source/mp/hybrid_models.rst
+  h_ed9443f8f568be 44-46,71-73,84,93,193,232-233
+docs/source/mp/index.rst
+  h_ed9443f8f568be 13,16-18,60-61,75-77,116-117,143-145,231,282-283,378-380
+docs/source/mp/l2_storage/fs_native.rst
+  h_ed9443f8f568be 69-77
+docs/source/mp/l2_storage/hf3fs.rst
+  h_ed9443f8f568be 192
+docs/source/mp/l2_storage/nixl.rst
+  h_ed9443f8f568be 159-167,185-187,195-197
+docs/source/mp/l2_storage/nixl_native.rst
+  h_ed9443f8f568be 56
+docs/source/mp/l2_storage/raw_block.rst
+  h_ed9443f8f568be 24-29,39-43,56,58-59,92-106,114-118,184-201,298-303,315-325,378
+docs/source/mp/l2_storage/s3.rst
+  h_ed9443f8f568be 6-7,11-17,48,51,53-58
+docs/source/mp/l2_storage/valkey.rst
+  h_ed9443f8f568be 62-68
+docs/source/mp/observability/index.rst
+  h_ed9443f8f568be 230
+docs/source/mp/observability/metrics.rst
+  h_ed9443f8f568be 802-803,806-809
+docs/source/mp/observability/traces.rst
+  h_ed9443f8f568be 257
+docs/source/mp/operator.rst
+  h_ed9443f8f568be 164-167
+docs/source/mp/p2p.rst
+  h_ed9443f8f568be 63-72
+docs/source/mp/request_transport.rst
+  h_ed9443f8f568be 4,11-12,28-76,84-91,98,110,119,144-148,150-152,158-159
+docs/source/mp/sdk.rst
+  h_ed9443f8f568be 35-36,52-53,78,94,100-107,122-123,143,149,162-174,246,248-251
+docs/source/mp/serde.rst
+  h_ed9443f8f568be 74-85
+docs/source/mp/tracing_and_debugging.rst
+  h_ed9443f8f568be 70
+docs/source/platform/devices/npu/engine_driven.rst
+  h_ed9443f8f568be 1-152
+docs/source/platform/devices/npu/hybrid_mamba.rst
+  h_ed9443f8f568be 1-101
+docs/source/platform/devices/npu/index.rst
+  h_ed9443f8f568be 1-16,20-289
+docs/source/platform/devices/npu/lmcache_driven.rst
+  h_ed9443f8f568be 1-180
+docs/source/platform/devices/npu/mp_mode.rst
+  h_ed9443f8f568be 1-103
+docs/source/platform/devices/rbln/index.rst
+  h_ed9443f8f568be 51-53,68-76
+docs/source/platform/devices/rocm/index.rst
+  h_ed9443f8f568be 4-5,7-48
+docs/source/platform/devices/xpu/index.rst
+  h_ed9443f8f568be 4-5,7-72
+docs/source/production/llm_d.rst
+  h_ed9443f8f568be 123
+docs/source/recipes/deepseek_v41_flash.rst
+  h_ed9443f8f568be 70
+docs/source/recipes/glm5_3_flash.rst
+  h_ed9443f8f568be 48,91
+docs/source/recipes/inkling2.rst
+  h_ed9443f8f568be 1-158
+docs/source/recipes/kimi_k3.rst
+  h_ed9443f8f568be 52,74,119,153
+docs/source/recipes/kimi_linear.rst
+  h_ed9443f8f568be 37,59,66,103
+docs/source/recipes/minimax_m3.rst
+  h_ed9443f8f568be 117
+docs/source/recipes/qwen3_5.rst
+  h_ed9443f8f568be 34,80
+docs/source/recipes/qwen3_8_flash_next.rst
+  h_ed9443f8f568be 41,55
+docs/source/recipes/qwen4_35b_a3b.rst
+  h_ed9443f8f568be 1-170
+examples/mp_runtime_plugins/README.md
+  h_ed9443f8f568be 6,79,90
+examples/mp_runtime_plugins/mp_plugin.py
+  h_ed9443f8f568be 5,23
+examples/p2p/README.md
+  h_ed9443f8f568be 79
+examples/serde/aesgcm/run_serde_aesgcm_example.sh
+  h_ed9443f8f568be 36
+examples/serde/fp8/run_serde_fp8_example.sh
+  h_ed9443f8f568be 36
+examples/sgl_integration/README.md
+  h_ed9443f8f568be 14
+examples/token_dropping/README.md
+  h_ed9443f8f568be 72
+examples/token_dropping/snapkv_token_dropping_hybridmodel.ipynb
+  h_ed9443f8f568be 1-984
+examples/token_dropping/utils.py
+  h_ed9443f8f568be 130-134
+lmcache/cli/commands/base.py
+  h_ed9443f8f568be 9,64-109
+lmcache/cli/commands/bench/engine_bench/command.py
+  h_ed9443f8f568be 26,47,103-104,544
+lmcache/cli/commands/bench/engine_bench/config.py
+  h_ed9443f8f568be 5,23,129-131,134-137,142,152,155-162,196-198,215,221,223,226-228,238,244-245,247,265-267,283,289-290,292,352-354
+lmcache/cli/commands/bench/engine_bench/interactive/__init__.py
+  h_ed9443f8f568be 19,33,172,178-180,203-205,214,216,291,299-300,324,371,383
+lmcache/cli/commands/bench/engine_bench/interactive/state.py
+  h_ed9443f8f568be 27-40
+lmcache/cli/commands/bench/engine_bench/workloads/__init__.py
+  h_ed9443f8f568be 56,174,178,190,228
+lmcache/cli/commands/bench/engine_bench/workloads/kv_tier_pressure.py
+  h_ed9443f8f568be 95,116,450-452,458,468-469,477,479,481-486,545,559-560,613,768,854-856
+lmcache/cli/commands/bench/l2_adapter_bench/command.py
+  h_ed9443f8f568be 225-228,298-301,303-313
+lmcache/cli/commands/bench/quality_bench/core/blend_counters.py
+  h_ed9443f8f568be 11,15,19,154-156,161,164,181-183,189,200,208-209,213-224
+lmcache/cli/commands/bench/quality_bench/core/run_stage.py
+  h_ed9443f8f568be 67,119-120,463
+lmcache/cli/commands/bench/server_bench/allocator.py
+  h_ed9443f8f568be 30-38,45,49-66,71
+lmcache/cli/commands/bench/server_bench/arguments.py
+  h_ed9443f8f568be 4-6,12-14,149-152,160-168,207
+lmcache/cli/commands/bench/server_bench/cases/baseline.py
+  h_ed9443f8f568be 16,19,24-30,44-58,71,148-154,250-251,267-268,326-378
+lmcache/cli/commands/bench/server_bench/client.py
+  h_ed9443f8f568be 14,249-254,590,820
+lmcache/cli/commands/bench/server_bench/config.py
+  h_ed9443f8f568be 8-9,16-17,42-44,46-48,65-66,89-95,178,180
+lmcache/cli/commands/bench/server_bench/helpers.py
+  h_ed9443f8f568be 8,16,18,22-23,172,182-183,195,201-204
+lmcache/cli/commands/coordinator.py
+  h_ed9443f8f568be 15,193-211,355-356,392-393
+lmcache/cli/commands/describe.py
+  h_ed9443f8f568be 10-12,14,27,31,37,48-93,96-100,105,134-140,142-146,150-153,156-159,161,164,167-168,170,173,175-183,185-188,208-223,257-273,277,283,335-362,515-519,531-532,540,543-553,557,563,576-613,649,654-658,666,668,673-675,677,688,690
+lmcache/cli/commands/kvcache.py
+  h_ed9443f8f568be 9,19-23,30-33,41,50,53,55,60-62,115,139-144
+lmcache/cli/commands/memory.py
+  h_ed9443f8f568be 9,33-36,45-46,48,70,72-75
+lmcache/cli/commands/query/_coordinator.py
+  h_ed9443f8f568be 18,30,40-42,47,58-60,63-65,83,90,95,98,103,111
+lmcache/cli/commands/query/_request.py
+  h_ed9443f8f568be 18,282-287,306
+lmcache/cli/commands/query/coordinator_command.py
+  h_ed9443f8f568be 16,47,90,95,99
+lmcache/cli/commands/query/engine_command.py
+  h_ed9443f8f568be 99-106
+lmcache/cli/commands/quota/_helpers.py
+  h_ed9443f8f568be 5,13,39,48,57,60,62,67-69
+lmcache/cli/commands/quota/delete_command.py
+  h_ed9443f8f568be 15,42,48-52
+lmcache/cli/commands/quota/get_command.py
+  h_ed9443f8f568be 15,42,48-52
+lmcache/cli/commands/quota/list_command.py
+  h_ed9443f8f568be 10,29,34-36
+lmcache/cli/commands/quota/set_command.py
+  h_ed9443f8f568be 15,49,60
+lmcache/cli/commands/server.py
+  h_ed9443f8f568be 8,38-41,64-65,67,95,97-100
+lmcache/cli/commands/trace/replay_events_command.py
+  h_ed9443f8f568be 15-19,52,84-87,102,118,129-136
+lmcache/cli/http.py
+  h_ed9443f8f568be 5,8,10,14-23,30-36,41-113,130-132,138-139,147,149,170-171
+lmcache/integration/atom/__init__.py
+  h_ed9443f8f568be 8-14,23,28-31,33
+lmcache/integration/atom/hasher.py
+  h_ed9443f8f568be 1-104
+lmcache/integration/atom/layout.py
+  h_ed9443f8f568be 1-264
+lmcache/integration/atom/multi_process_adapter.py
+  h_ed9443f8f568be 52-68,80,132,145,153-154,159-161,172,193,230,259,283,306-308,318,336,347,357,371,381-382,391-393,404,630,901,914,924
+lmcache/integration/atom/transfer.py
+  h_ed9443f8f568be 1-197
+lmcache/integration/sglang/lmcache_mp_metadata.py
+  h_ed9443f8f568be 21-22,24,50
+lmcache/integration/sglang/unified_kv_adapter.py
+  h_ed9443f8f568be 83-88,91-98,117-119,127,205-215,218-222,232,244-444,446-448,451,465
+lmcache/integration/sglang/unified_lmcache_mp_connector.py
+  h_ed9443f8f568be 14,17,34-39,52-87,109-131,311-313,316,350-351,465-485,539-540,542-549,551-566,571,574-575,577,603-611,614-634,702,766-780,784-786,797,802-816,819,822,826-828,832,906-908,1238,1244-1260,1263,1269
+lmcache/integration/tensorrt_llm/__init__.py
+  h_ed9443f8f568be 2,4,7-10,18-19,28
+lmcache/integration/tensorrt_llm/tensorrt_mp_adapter.py
+  h_ed9443f8f568be 61-77,82-88,103,113-115,165,172,197,223-228,252-254,259-265,267-271,336-338,344-345,347-348,354-355,445,452
+lmcache/integration/vllm/experimental/__init__.py
+  h_ed9443f8f568be 11-13,15-21
+lmcache/integration/vllm/experimental/dispatcher.py
+  h_ed9443f8f568be 5,14,17-21,74-75,81-83,102,173,207,210-215
+lmcache/integration/vllm/experimental/q_metadata.py
+  h_ed9443f8f568be 1-142
+lmcache/integration/vllm/experimental/qringbuffer.py
+  h_ed9443f8f568be 9,17,20-22,30-32,56-57,64,211-234,258,275-276,278-296,302-318,331-332,335-336,344-346,366-379,413-418,426-427,471,473,475-479,488-489,515-671,676-678,681,683,685-686,688-689,691,693,695,698,700,702,707,709,712-715,717-718,720-754,756-758,768-770,797,828-829,840-841,845-846,853-872,887,930,941-946,987,993-995,1002-1003,1015-1024,1026-1029,1039
+lmcache/integration/vllm/kv_cache_group_edits.py
+  h_ed9443f8f568be 230,237-239,251-252,341,365,528,606-608,621,1010,1051
+lmcache/integration/vllm/kv_cache_groups.py
+  h_ed9443f8f568be 39-42
+lmcache/integration/vllm/lmcache_mp_connector.py
+  h_ed9443f8f568be 60,83,97-101,159-191,644,647-649,654-657,673-677,693-694,698-704,706-707,738,753-755,758-761,763-766,768-769,796-817,910-916,935,944-946,954,959-961,973,982-984,1115-1119,1122,1124-1129,1131-1165,1167-1189,1211-1213,1244-1247,1422,1425-1427,1429-1433,1435-1442,1477,1515,1729-1730,1736-1737,1855-1856,1883-1909,1920-1923,1926,1928,1949-1950,1959-1961,1970-1983,2012-2016,2080-2099,2221-2229,2233,2261-2269,2273,2374,2405-2426,2469-2517,2529,2557,2559-2561,2565-2601
+lmcache/integration/vllm/lmcache_mp_metadata.py
+  h_ed9443f8f568be 30,36,45,48-53,148,152-164,185-186,188-190,192-199,380,396-398,449,499-500,517-519,540-541,576,707,715-717,758-760,765,776-777,783-785,791,793-903
+lmcache/integration/vllm/mp_server_launcher.py
+  h_ed9443f8f568be 12,28,32,40,42-45,65-67,91,247,287-288,339,378-379,386,393-404,438,489,542,577-578,590
+lmcache/integration/vllm/utils.py
+  h_ed9443f8f568be 135-142,154-156,321-379,454
+lmcache/integration/vllm/vllm_multi_process_adapter.py
+  h_ed9443f8f568be 28,34-38,47-48,66,126,155,269,271,276-277,280-283,285-303,311,314,320,474,527-531,607,622,631,639,657,663,671,674,683-684,694,827,934,1144-1172,1343,1358,1366,1374,1392-1395,1397,1418,1443,1476-1479,1516,1529,1543-1544,1655-1658,1726-1731,1740,1830-1832,1846,1850-1894,1905-1907,1924,2002-2003,2025-2026,2030-2031,2063-2087,2121,2144,2292-2296,2595-2597
+lmcache/lmcache_frontend/app.py
+  h_ed9443f8f568be 29,104-148,656-661,664-680,687-701,729-733,736-749,752-759
+lmcache/lmcache_frontend/static/js/app.js
+  h_ed9443f8f568be 225,236,277-291,296,301,303-336,386-387,415-420,441-443,452,454,469,471-472,524,535,543-544,550,568,782-783,785-786,790-793,795-796,800-803,805-807,813,825,829,880-892,896,907-908,911,924,965-966,970-971,978,988,1004,1241-1246
+lmcache/sdk/__init__.py
+  h_ed9443f8f568be 6,24,27
+lmcache/sdk/context.py
+  h_ed9443f8f568be 22,27,39-119,121,156,166,182-184,279-280,286,295,302-303,306,330-345,363-364,368,370,374-402,410-411,431,440-450,458,619-669,674-675,677-678,681-684,686-687,692-699,702-704,709-713,717,719-722,758,760-762,764-765,771-784,786-788,795,800,806,831,841-842,875-877
+lmcache/sdk/kvcache.py
+  h_ed9443f8f568be 25,28
+lmcache/sdk/qcache.py
+  h_ed9443f8f568be 24
+lmcache/sdk/request.py
+  h_ed9443f8f568be 25,27,141,157-162,225-229,272-302,308,317-319,322-323,334-340,342-343,345-348,350-352,354-415,422,432-433,440,448-452,466-475,477-516,521,523-534
+lmcache/sdk/wrapper/ring_mapping.py
+  h_ed9443f8f568be 5-7
+lmcache/sdk/wrapper/ring_transfer.py
+  h_ed9443f8f568be 18,43-46,56-57,63-69,98,111,122-127,139-141,144-146,155-156,165,169,173,178,182-184,198-199,201-207,215,222,230,234,236-238,242,245-247,274-300,324,337,342-344,351,366,368-369,384,395-397,399,401-402,410-415,429-450,453-487,489-490,494-496,508-517,526,528-529,537-539,541,545-546,553,560-564,569-577,580-592
+lmcache/tools/cache_simulator/simulator.py
+  h_ed9443f8f568be 79-82,91
+lmcache/tools/cache_simulator/trace_analyze.py
+  h_ed9443f8f568be 39,446-450,456-457,462,464,481,497-507,803
+lmcache/usage_telemetry/metric_specs.py
+  h_ed9443f8f568be 49,59,65
+lmcache/usage_telemetry/mp_continuous.py
+  h_ed9443f8f568be 96,213
+lmcache/v1/client/async_engine_driven.py
+  h_ed9443f8f568be 78-79,90,105-106
+lmcache/v1/client/heartbeat.py
+  h_ed9443f8f568be 83-94,97,100-102,137-143,145-146,150-151,158-162
+lmcache/v1/client/transfer_context/__init__.py
+  h_ed9443f8f568be 21
+lmcache/v1/client/transfer_context/base.py
+  h_ed9443f8f568be 19,32,68,260,467-470,477,487,510-520,655-665
+lmcache/v1/client/transfer_context/inline.py
+  h_ed9443f8f568be 15-18,25-26
+lmcache/v1/client/transfer_context/shm.py
+  h_ed9443f8f568be 22-25
+lmcache/v1/client/transport/factory.py
+  h_ed9443f8f568be 21-22,37-38,42-44,63
+lmcache/v1/client/transport/grpc_impl/__init__.py
+  h_ed9443f8f568be 8
+lmcache/v1/client/transport/grpc_impl/client.py
+  h_ed9443f8f568be 17-18
+lmcache/v1/client/worker_transfer.py
+  h_ed9443f8f568be 37,54,109,129-131,134-136,162,180-182,273,277-283,286-287,295-297,546,554-559,571,653,836,877-883,890,1131,1728,1783,1785
+lmcache/v1/common/cache_kind.py
+  h_ed9443f8f568be 39-80
+lmcache/v1/common/custom_types.py
+  h_ed9443f8f568be 54,362,380,424-465
+lmcache/v1/common/engine_dtype.py
+  h_ed9443f8f568be 1-44
+lmcache/v1/common/group_view.py
+  h_ed9443f8f568be 33
+lmcache/v1/common/identity.py
+  h_ed9443f8f568be 1-108
+lmcache/v1/common/kv_format/specs/base.py
+  h_ed9443f8f568be 11,30-31
+lmcache/v1/common/kv_layer_groups.py
+  h_ed9443f8f568be 880
+lmcache/v1/common/logging.py
+  h_ed9443f8f568be 10-12
+lmcache/v1/common/token_codec.py
+  h_ed9443f8f568be 19-21,54-55,59-74
+lmcache/v1/common/transfer_channel/api.py
+  h_ed9443f8f568be 45-50
+lmcache/v1/common/transfer_context.py
+  h_ed9443f8f568be 1-89
+lmcache/v1/common/utils.py
+  h_ed9443f8f568be 535-536,876-880
+lmcache/v1/distributed/api.py
+  h_ed9443f8f568be 18-20,33-35,57-60,96-106,194-196,198-203,205,207-219,221-222,224-274,276-292,296-297,299,301-329,690-693,710-711,818-897,903,932-933,942,944-971,981,1003-1004,1020,1039,1043-1058,1062-1063
+lmcache/v1/distributed/config.py
+  h_ed9443f8f568be 9,169-221,226,232-234,262-289,362,401-405,431-437,441,450-451,454-456,459-460,465-473,577,737-742,755,835-844,872-874,882-889,891-895,900-913,993,1002-1004,1006-1009,1082-1090,1148-1149,1159-1160,1167-1168,1175,1183-1190,1278-1280,1392-1419,1424,1429,1436,1439-1445,1455,1457,1495,1521
+lmcache/v1/distributed/eviction_policy/__init__.py
+  h_ed9443f8f568be 13-15,28
+lmcache/v1/distributed/eviction_policy/arc.py
+  h_ed9443f8f568be 98,106,108-112,123-127,209-210,282-301
+lmcache/v1/distributed/eviction_policy/factory.py
+  h_ed9443f8f568be 7,27-28
+lmcache/v1/distributed/eviction_policy/fifo.py
+  h_ed9443f8f568be 1-26
+lmcache/v1/distributed/internal_api.py
+  h_ed9443f8f568be 283-286,360-367
+lmcache/v1/distributed/key_codec.py
+  h_ed9443f8f568be 7,14,95-103,105-112,118-120,162-169
+lmcache/v1/distributed/l1_manager/base.py
+  h_ed9443f8f568be 139-145,229-235,275-283,318-323,462,470-471,845,887,937,975,1050-1103,1135-1141,1146-1148,1191-1192,1230,1235-1236,1304-1340,1350,1356,1372-1376,1378
+lmcache/v1/distributed/l1_manager/devdax.py
+  h_ed9443f8f568be 16
+lmcache/v1/distributed/l2_adapters/aerospike_l2_adapter.py
+  h_ed9443f8f568be 134-137,153-154
+lmcache/v1/distributed/l2_adapters/base.py
+  h_ed9443f8f568be 423-427,444-446
+lmcache/v1/distributed/l2_adapters/bigtable_key_encoder.py
+  h_ed9443f8f568be 35-37
+lmcache/v1/distributed/l2_adapters/config.py
+  h_ed9443f8f568be 37-45,385-392,467-468
+lmcache/v1/distributed/l2_adapters/dax_l2_adapter.py
+  h_ed9443f8f568be 35,47-48,219-227,343,1059,1062,1065,1580-1648,1653,1657,1661-1667,1705,1720,1746,1751,1754-1756,1758-1762,1769,1835-1839,1842
+lmcache/v1/distributed/l2_adapters/fs_l2_adapter.py
+  h_ed9443f8f568be 15,44,254-259,518,541,649-722,726,734-735,737-738,741,743-747,749,788
+lmcache/v1/distributed/l2_adapters/fs_native_l2_adapter.py
+  h_ed9443f8f568be 57-88,262-265
+lmcache/v1/distributed/l2_adapters/gdr_peer_l2_adapter.py
+  h_ed9443f8f568be 1-284
+lmcache/v1/distributed/l2_adapters/mooncake_store_l2_adapter.py
+  h_ed9443f8f568be 82-85,185
+lmcache/v1/distributed/l2_adapters/native_connector_l2_adapter.py
+  h_ed9443f8f568be 480,483,538,587-592,596
+lmcache/v1/distributed/l2_adapters/nixl_store_dynamic_l2_adapter.py
+  h_ed9443f8f568be 16,104-107,115-134,354-358,656-659,684-688
+lmcache/v1/distributed/l2_adapters/nixl_store_l2_adapter.py
+  h_ed9443f8f568be 44-66,200-202,297,307-335,338,465-481,522,798-804,814,821,823,839-842,876,890-891,899-919,1072-1075
+lmcache/v1/distributed/l2_adapters/p2p_l2_adapter.py
+  h_ed9443f8f568be 35,38,40,62,64,66-70,89-90,98,143-145,157,160,167-178,258-348,395-399,479-482,489-492,494-495,531-533,564-567,569,627,722,733-734,741-1047,1062-1067,1103-1107,1188-1214,1250,1262,1271-1279,1307-1308,1517,1525
+lmcache/v1/distributed/l2_adapters/raw_block/__init__.py
+  h_ed9443f8f568be 17,45
+lmcache/v1/distributed/l2_adapters/raw_block/core.py
+  h_ed9443f8f568be 20,32,54,57-60,62-63,121-128,137-147,206-214,285,329-331,340-354,614-617,654-655,770-771,825-826,828-829,1352,1378,1399,1892-1897,1905,1911,1929,1937-1939,1944-1958,2030,2240-2247,2249-2253,2255,2259-2263,2291,2325
+lmcache/v1/distributed/l2_adapters/raw_block/io_engine.py
+  h_ed9443f8f568be 22,26,79,85,90-91,100-101,135-137,139-140,144-146,151-153,211-255,1243-1244,1253-1261
+lmcache/v1/distributed/l2_adapters/raw_block/spdk_ffi.py
+  h_ed9443f8f568be 2-13,16-18,25-26,29-30,32-35,37-40,42-53,55,57-196,198-199,201-209,211-212,214-218,220-224,226-229,231-236,238-239,241-244,246-284,287-290,293,295-301,303-311,313-320,322-330,332-347,349-377,379-380,383-385,387-392,394-395,397-400,402-413,415-423,425,427-428,430,432-438,441-446,449-455,457-462,464-478,480-488,490-491,494,496-501,503-510
+lmcache/v1/distributed/l2_adapters/raw_block/spdk_io_engine.py
+  h_ed9443f8f568be 2-20,22-25,28-32,35-38,40-43,46,48-49,51-52,54-55,57-59,62-63,65-70,72-79,82,85-90,92-96,98-101,103-118,121-126,129-131,133-159,161-163,165-166,168,171-172,174-175,177-180,182,184-186,188,191-193,196-198,200-205,207-228,230-238,240-249,251-252,254-256,258-282,284-286,288-296,298-299,301-302,304-312,315-316,318-326,328-331,334-335,337-342,344-361,364-378,380-390,392-441,444-446,448-450,452-464,467-468,470-473,475-489,491-493,495-514,516-524,526-542,544-553,555-566,568-598,600-611,613-615,617-623,625-630,632-635,637-657,659-674,676-690,692-700,702-703,705-712,714-720,722-725,727-774,776,778-783,785-787,789-803,805-807,809-812,814-816,818-823,825-827,829-834,836-837,839-840,842-855,857-858,860-863,865-866,868-872,874-875,877-881,883-884,886-891,893-894,896-899,901-905,907-943,945-953,955-956,958-962,964-965,967-968,970-985,987-988,990-991,993-1015,1017-1018,1020-1022,1024-1027,1029-1030,1032-1036,1038-1039,1041-1044,1046-1047,1049-1063,1065-1067,1069-1070,1072-1078,1080-1081,1083-1089,1091-1092,1094-1101
+lmcache/v1/distributed/l2_adapters/raw_block_l2_adapter.py
+  h_ed9443f8f568be 227,254-259,304-317,378-383,388-397,498-503,511-512,536,560-569,598-603,634,640-648,704-727
+lmcache/v1/distributed/l2_adapters/resp_l2_adapter.py
+  h_ed9443f8f568be 92-95,105-106
+lmcache/v1/distributed/l2_adapters/valkey_l2_adapter.py
+  h_ed9443f8f568be 36,371-379,455-458,491-495
+lmcache/v1/distributed/memory_manager/devdax_l1_memory_manager.py
+  h_ed9443f8f568be 13
+lmcache/v1/distributed/memory_manager/l1_memory_manager.py
+  h_ed9443f8f568be 17-23
+lmcache/v1/distributed/memory_manager/shared_devdax_region.py
+  h_ed9443f8f568be 22-24
+lmcache/v1/distributed/p2p.py
+  h_ed9443f8f568be 20-21,24-26,36,79,109-110,161-176
+lmcache/v1/distributed/serde/asym_k16_v8.py
+  h_ed9443f8f568be 7,53-59
+lmcache/v1/distributed/serde/fp8.py
+  h_ed9443f8f568be 7,42-48,91-94
+lmcache/v1/distributed/storage_controllers/prefetch_controller.py
+  h_ed9443f8f568be 20-21,40,46,537-567,596-600,654-657,671-673,726,761-762,821-842,861,937-942,946-952,964-965,1209-1210,1214-1218,1221-1230,1245-1246,1249-1251,1270,1276-1284,1380,1386-1390,1745-1747,1876-1885,1887-1896
+lmcache/v1/distributed/storage_controllers/store_controller.py
+  h_ed9443f8f568be 23,646-648,656-658
+lmcache/v1/distributed/storage_controllers/write_policy.py
+  h_ed9443f8f568be 14-16,19-20,105-107,115-139
+lmcache/v1/distributed/storage_manager.py
+  h_ed9443f8f568be 10,47,87-91,192,639-666,772-788,1217,1725-1726,1735,1737-1739,1743
+lmcache/v1/distributed/transfer_channel/abstract.py
+  h_ed9443f8f568be 124-142
+lmcache/v1/distributed/transfer_channel/impl/mooncake_te_impl.py
+  h_ed9443f8f568be 5,68-109,147,149,187-227,243-244,246-253,255-267,270-279,282-284,291-308,327-330,346-360,368-374,376-425,429,440,442
+lmcache/v1/distributed/transfer_channel/impl/nixl_impl.py
+  h_ed9443f8f568be 194-221,299,301
+lmcache/v1/gpu_connector/gds_backends/_file.py
+  h_ed9443f8f568be 12-14,42
+lmcache/v1/gpu_connector/gds_backends/_nds_libnds.py
+  h_ed9443f8f568be 1-457
+lmcache/v1/gpu_connector/gds_backends/base.py
+  h_ed9443f8f568be 86-94
+lmcache/v1/gpu_connector/gds_backends/cufile.py
+  h_ed9443f8f568be 7,14,69-87,98-107,110-124,149-153,177-187,194
+lmcache/v1/gpu_connector/gds_backends/nds.py
+  h_ed9443f8f568be 1-161
+lmcache/v1/gpu_connector/gds_backends/opends.py
+  h_ed9443f8f568be 1-186
+lmcache/v1/gpu_connector/gds_context.py
+  h_ed9443f8f568be 44-48,111-117,195-197,232-239,257-261,270-272,281-282,343-454,519,525,538,647-649,671-674
+lmcache/v1/gpu_connector/gpu_ops.py
+  h_ed9443f8f568be 12-14
+lmcache/v1/memory_management.py
+  h_ed9443f8f568be 5,24,263-279,423-425,459,467-469,631-633,835,846-849,855-859,867,879,885,893-895,909,921-949,1087,1092,1096,1101,1120-1125,1130-1135,1142-1147,1149-1152,1155,1159,1183-1185,1191-1209,1424-1429,1462
+lmcache/v1/memory_orchestrator/_codec.py
+  h_ed9443f8f568be 31
+lmcache/v1/memory_orchestrator/_proto_gen/__init__.py
+  h_ed9443f8f568be 12
+lmcache/v1/memory_orchestrator/_proto_gen/memory_orchestrator_pb2.pyi
+  h_ed9443f8f568be 5
+lmcache/v1/memory_orchestrator/protos/memory_orchestrator.proto
+  h_ed9443f8f568be 10
+lmcache/v1/memory_orchestrator/service.py
+  h_ed9443f8f568be 29,78-84,116,205-212,270-271,289-302,307,311,314-319
+lmcache/v1/mp_coordinator/app.py
+  h_ed9443f8f568be 85
+lmcache/v1/mp_coordinator/background_loops.py
+  h_ed9443f8f568be 22-25,59,151
+lmcache/v1/mp_coordinator/config.py
+  h_ed9443f8f568be 14,73-75,127-131,156-157,163-165,189-192
+lmcache/v1/mp_coordinator/controllers/base.py
+  h_ed9443f8f568be 21-24,52
+lmcache/v1/mp_coordinator/controllers/eviction_controller.py
+  h_ed9443f8f568be 24,36-37,39,77-79,97,107-108,116,183-184,186-189,191,195-197,219-224,226-230,237-255,310-315,322,325-329,558-566,568-573
+lmcache/v1/mp_coordinator/controllers/eviction_http_api.py
+  h_ed9443f8f568be 41,57-61,343-347,353-354,359-361,382-383,388-390,407,409-410,440-441,450-451,454-456,461-462,471-479,503-507,509-512,524-527,529-530,564-565,567-569,576-577,579-580
+lmcache/v1/mp_coordinator/controllers/prefetch_manager.py
+  h_ed9443f8f568be 28-31,99,127,134,166-169
+lmcache/v1/mp_coordinator/http_apis/cache_api.py
+  h_ed9443f8f568be 15-18,44,51-52,76,136-155
+lmcache/v1/mp_coordinator/http_apis/dependencies.py
+  h_ed9443f8f568be 13,83-84,86-87,89-90,92-99,101
+lmcache/v1/mp_coordinator/http_apis/directory_api.py
+  h_ed9443f8f568be 34-37,75-79
+lmcache/v1/mp_coordinator/http_apis/instances_api.py
+  h_ed9443f8f568be 57
+lmcache/v1/mp_coordinator/http_auth.py
+  h_ed9443f8f568be 28
+lmcache/v1/mp_coordinator/ingest/event_broadcaster.py
+  h_ed9443f8f568be 19-22,75
+lmcache/v1/mp_coordinator/ingest/event_gate.py
+  h_ed9443f8f568be 28-35,149
+lmcache/v1/mp_coordinator/ingest/kafka_event_source.py
+  h_ed9443f8f568be 47-50,102
+lmcache/v1/mp_coordinator/ingest/stream_position.py
+  h_ed9443f8f568be 27-30,33
+lmcache/v1/mp_coordinator/persistence/checkpoint.py
+  h_ed9443f8f568be 26-29,116
+lmcache/v1/mp_coordinator/persistence/metadata.py
+  h_ed9443f8f568be 19-22,62
+lmcache/v1/mp_coordinator/registrar.py
+  h_ed9443f8f568be 16,26-27,58,92,121,138
+lmcache/v1/mp_coordinator/schemas.py
+  h_ed9443f8f568be 33-36,134-135,463-551,708,711-715,722-740,762,766-770,778-782,792,795-798,809,817,820-824,831-832,838-854,862-863
+lmcache/v1/mp_coordinator/views/instance_registry.py
+  h_ed9443f8f568be 27-30,87
+lmcache/v1/mp_coordinator/views/key_directory.py
+  h_ed9443f8f568be 26,38-42,44,191-193,343-382,405-432
+lmcache/v1/mp_coordinator/views/server_config.py
+  h_ed9443f8f568be 32,34,47
+lmcache/v1/mp_coordinator/views/usage_manager.py
+  h_ed9443f8f568be 33-37,39,67-69
+lmcache/v1/mp_observability/README.md
+  h_ed9443f8f568be 3-4,6-8
+lmcache/v1/mp_observability/config.py
+  h_ed9443f8f568be 48
+lmcache/v1/mp_observability/event.py
+  h_ed9443f8f568be 106-108
+lmcache/v1/mp_observability/otel_init.py
+  h_ed9443f8f568be 18-19,21,297-298,321-344,372-395
+lmcache/v1/multiprocess/affinity_pool.py
+  h_ed9443f8f568be 11-14,18,20-21,27-28,32-33,38-72,77,122-146,151-168,219-221,225,232-233
+lmcache/v1/multiprocess/cache_control/key_resolver.py
+  h_ed9443f8f568be 2-15,23,44-48,50-62,72-101,109,113,122-123,130,132-134,137,144-145,148,150-152,155,157,160-163,165-167,170-188,191,194-195,197-221
+lmcache/v1/multiprocess/cache_control/prefetch_service.py
+  h_ed9443f8f568be 4-5,14,18-26,33-35,81-83,85,87-88,90-142,144-152,159-164,166-170,197-243
+lmcache/v1/multiprocess/config.py
+  h_ed9443f8f568be 15,43-44,53-54,316-321,440,442,460-461,876-893,912-913
+lmcache/v1/multiprocess/custom_types.py
+  h_ed9443f8f568be 5-9,11-15
+lmcache/v1/multiprocess/deferred.py
+  h_ed9443f8f568be 1-34
+lmcache/v1/multiprocess/distributed/kv_codec/__init__.py
+  h_ed9443f8f568be 8,20,26,35
+lmcache/v1/multiprocess/distributed/kv_codec/asym_k16_v8.py
+  h_ed9443f8f568be 25,32
+lmcache/v1/multiprocess/distributed/kv_codec/encoded_kv.py
+  h_ed9443f8f568be 18,218,229
+lmcache/v1/multiprocess/engine_context.py
+  h_ed9443f8f568be 16,22,27,40-41,53,100,110,112,126-149,162,180,202-204,217-226,231-233,237,263-276,300-306,317-318,333,348-349,355-356,390-391,408,426-427,429-431,449-450,457-458,470,472,475,483-492,496,509-516,519-521,529,535-537,539,541-542,544,546-549,589-591,609-612,625,639,642-643,648,663-666,674,677-680,691,700,703-706
+lmcache/v1/multiprocess/engine_module.py
+  h_ed9443f8f568be 8,10-19,21,77,85-88,90,112-115,133-169,184-186
+lmcache/v1/multiprocess/ext_server_module.py
+  h_ed9443f8f568be 149
+lmcache/v1/multiprocess/http_api_registry.py
+  h_ed9443f8f568be 10
+lmcache/v1/multiprocess/http_apis/cache_api.py
+  h_ed9443f8f568be 109,114-117,120-127
+lmcache/v1/multiprocess/http_apis/common_api.py
+  h_ed9443f8f568be 28
+lmcache/v1/multiprocess/http_apis/config_api.py
+  h_ed9443f8f568be 12
+lmcache/v1/multiprocess/http_apis/dax_reconfigure.py
+  h_ed9443f8f568be 1-131
+lmcache/v1/multiprocess/http_apis/l1_reconfigure_api.py
+  h_ed9443f8f568be 27-30
+lmcache/v1/multiprocess/http_apis/reconfigure_api.py
+  h_ed9443f8f568be 5,15-17,26-27,147-149
+lmcache/v1/multiprocess/http_apis/reconfigure_schemas.py
+  h_ed9443f8f568be 53-61,92,94
+lmcache/v1/multiprocess/http_apis/schemas.py
+  h_ed9443f8f568be 15,17,42-54,57-59,64,67-79
+lmcache/v1/multiprocess/http_auth.py
+  h_ed9443f8f568be 19
+lmcache/v1/multiprocess/http_server.py
+  h_ed9443f8f568be 224,353-354
+lmcache/v1/multiprocess/modules/blend/lookup.py
+  h_ed9443f8f568be 29,34,82,186-187,194-197,237-238,244-266,416,432,490,539,654-658,666-674,731-732,754,830,903
+lmcache/v1/multiprocess/modules/blend/module.py
+  h_ed9443f8f568be 74,155-156,165,285,288-293
+lmcache/v1/multiprocess/modules/blend/registration.py
+  h_ed9443f8f568be 62-64
+lmcache/v1/multiprocess/modules/blend/retrieve.py
+  h_ed9443f8f568be 48-50,251-253,650
+lmcache/v1/multiprocess/modules/blend/rope.py
+  h_ed9443f8f568be 67-70,80-83,101-110
+lmcache/v1/multiprocess/modules/blend/store.py
+  h_ed9443f8f568be 92,165
+lmcache/v1/multiprocess/modules/engine_driven_transfer.py
+  h_ed9443f8f568be 5,29-30,40,43,65,68,76,79-84,87-89,104,112-117,124-125,192,199-201,209-220,320,342-344,347,356-358,367-369,374,380,402-405,528-552,570-575,578-582,584-587,589-605,610-626,678,682-684,732,734-736,740,747,759-760,847,858-862,871,878-884,887-889,905-911,929,946,951,958,994-996,1005,1012-1013
+lmcache/v1/multiprocess/modules/kv_events.py
+  h_ed9443f8f568be 131
+lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py
+  h_ed9443f8f568be 5-7,32-37,43,50-51,55,59-62,82-84,200-296,313,322-323,329,334-343,345-347,349-411,427,435,439-441,447,574,581-583,591-602,666,710-713,730,745,751,767-768,788-794,799,802-805,838-842,859-864,899-901,907,912-913,924-929,932-936,938-941,943-952,958-973,1050,1067,1070-1072,1241-1244,1253,1256-1260,1364,1400,1416-1422,1448,1458,1461-1463,1479-1490,1513-1515,1644-1649,1654-1660,1673-1679,1681-1690,1769,1774-1778,1790-1791,1796-1797,1799,1802-1803,1812,1823,1829,1844,1846,1854,1883,1890,1896-1897,1910,1914,1916,1924
+lmcache/v1/multiprocess/modules/lookup.py
+  h_ed9443f8f568be 14,27,83-177,183-184,189-199,202,209,212-213,251,277-281,283,320,339-342,361-363,388-391,397-401,404-405,414,433,454-455,465,467,477,498,508-509,512-513,518-520,532,541-572,593,722-729,731-732,776-777,792-793,802-806,815-819,853-855,870-871,878-879,885,888-889,895,906,919-920,946,1008-1011,1013-1014,1071,1077,1089,1091,1104-1106,1123-1131,1134-1139,1141-1143,1146,1151,1171-1199
+lmcache/v1/multiprocess/modules/management.py
+  h_ed9443f8f568be 5,9,24-25,32,52,67,78,82,86-91,94,156-174,189,192-201,204-205,208,210,262-279
+lmcache/v1/multiprocess/modules/p2p_controller.py
+  h_ed9443f8f568be 67,71,73-76,83-86,89,91,93-95,97-99,104,117,164,171,340
+lmcache/v1/multiprocess/modules/server_transfer.py
+  h_ed9443f8f568be 6-7,21-25,28-33,108-109,119-120,137-138,149-150,165-166,175-176,234-235,338-339,398,413-414,427,434-446,449-455,457-458,460-462,464-478,480-481,483,536-537,557,627-628,644,661-662,680
+lmcache/v1/multiprocess/mp_runtime_plugin_launcher.py
+  h_ed9443f8f568be 20,22
+lmcache/v1/multiprocess/object_group_transfer/__init__.py
+  h_ed9443f8f568be 17-22,28,34,38,40,46,51
+lmcache/v1/multiprocess/object_group_transfer/api.py
+  h_ed9443f8f568be 2-9,13,16,19-20,23-24,26-30,32-36,38-40,43-45,47-53,55-59,62-75,77-104,106-114
+lmcache/v1/multiprocess/object_group_transfer/base_dma.py
+  h_ed9443f8f568be 2,5,11,15-16,18-20,22-28,30-35
+lmcache/v1/multiprocess/object_group_transfer/direct_copy.py
+  h_ed9443f8f568be 15-16,19-21,262-359
+lmcache/v1/multiprocess/object_group_transfer/dispatch.py
+  h_ed9443f8f568be 2-3,6,14,16-17,20,40-41,63-87
+lmcache/v1/multiprocess/object_group_transfer/dma_context.py
+  h_ed9443f8f568be 1-210
+lmcache/v1/multiprocess/object_group_transfer/engines.py
+  h_ed9443f8f568be 9-10,17-22,24-41,57-65,68-69,71-72,74-75,78-92,94-102,136-252,254,260,268
+lmcache/v1/multiprocess/object_group_transfer/gpu_dma.py
+  h_ed9443f8f568be 16-31,35,60-134
+lmcache/v1/multiprocess/object_group_transfer/nic_dma.py
+  h_ed9443f8f568be 17-22,26,49-73
+lmcache/v1/multiprocess/object_group_transfer/nvme_dma.py
+  h_ed9443f8f568be 2-7,10-12,18-27,29-43,46-53,55,67,82-401
+lmcache/v1/multiprocess/object_group_transfer/staged_copy.py
+  h_ed9443f8f568be 6,22-24,31-33,251,263,306,322-357,367,381,435-446
+lmcache/v1/multiprocess/object_group_transfer/unfull_chunk.py
+  h_ed9443f8f568be 15-19,21-22,100-146,151-155,168-170,220,224-226,233,245-246,248,256,258,266-303,306,313,318-322,330-334,339-342,344-411,415-420,422-423,427
+lmcache/v1/multiprocess/plugin_modules/qstore.py
+  h_ed9443f8f568be 15,49,57-59,187,245,483,492,498-499,532-537,556-558,564,659,982,989-993,996,1005,1007,1010-1012,1015,1018-1020,1050,1093
+lmcache/v1/multiprocess/request_handler.py
+  h_ed9443f8f568be 7,11-12,81-107,113-115,125
+lmcache/v1/multiprocess/server.py
+  h_ed9443f8f568be 132,438-439,448,474,485
+lmcache/v1/multiprocess/session.py
+  h_ed9443f8f568be 10,28-31,63,234-236,240,275,297,305
+lmcache/v1/multiprocess/transport/grpc_impl/aio_server.py
+  h_ed9443f8f568be 224,240
+lmcache/v1/multiprocess/transport/grpc_impl/native_server.py
+  h_ed9443f8f568be 25,319,365,371-376,385,390-411,423-425,429-440,442
+lmcache/v1/multiprocess/transport/grpc_impl/server_handlers.py
+  h_ed9443f8f568be 8,17,38,100-102
+lmcache/v1/multiprocess/transport/server_factory.py
+  h_ed9443f8f568be 25-27,33-34,37
+lmcache/v1/platform/__init__.py
+  h_ed9443f8f568be 11-13
+lmcache/v1/platform/_device_detect.py
+  h_ed9443f8f568be 20,22-23,31-33,36,156-242,395-407
+lmcache/v1/platform/base/__init__.py
+  h_ed9443f8f568be 5-7
+lmcache/v1/platform/base/cache_context.py
+  h_ed9443f8f568be 4-7,15-17,30,35,45-52,54,64-67,74-76,217-278,588-661
+lmcache/v1/platform/base/device_ops.py
+  h_ed9443f8f568be 14,17-18,27-30,42-43,96,107,168-171,278-298
+lmcache/v1/platform/base/device_spec.py
+  h_ed9443f8f568be 4-6,25,56,66,70,80-82,95-96,149,161-162,248-264,280-281,311-312,320
+lmcache/v1/platform/base/dma_resources.py
+  h_ed9443f8f568be 2-5,8,13-15,18-19,21,23-28,31-36,38-76,78-92,94-101,103-106,108-125
+lmcache/v1/platform/base/event_ipc.py
+  h_ed9443f8f568be 170,173
+lmcache/v1/platform/base/ipc_wire.py
+  h_ed9443f8f568be 2-6,9
+lmcache/v1/platform/base/ipc_wrapper.py
+  h_ed9443f8f568be 5-8,15,24,81-82,95-98,102,137-172,220-221,253-254,258,273-274,276-278,280,297-303
+lmcache/v1/platform/base/pin_memory.py
+  h_ed9443f8f568be 23-24
+lmcache/v1/platform/cache_context.py
+  h_ed9443f8f568be 4-5,94-96
+lmcache/v1/platform/device_ops_helper.py
+  h_ed9443f8f568be 2-11,19,43,45-46,60-63,65-69,71,73-76,82-88,90-114,116,122,132-200,204-206,210-211
+lmcache/v1/platform/devices/cpu/cache_context.py
+  h_ed9443f8f568be 229-230,461-464
+lmcache/v1/platform/devices/cpu/ipc_wire.py
+  h_ed9443f8f568be 1-16
+lmcache/v1/platform/devices/cpu/shm.py
+  h_ed9443f8f568be 26,32,69-72,79,166
+lmcache/v1/platform/devices/cuda/__init__.py
+  h_ed9443f8f568be 145-156
+lmcache/v1/platform/devices/cuda/cache_context.py
+  h_ed9443f8f568be 345-363,548,675-678
+lmcache/v1/platform/devices/cuda/device_ops.py
+  h_ed9443f8f568be 14,24,26-28,30,45-48,117-120,141-142,148-182
+lmcache/v1/platform/devices/cuda/ipc_wire.py
+  h_ed9443f8f568be 1-61
+lmcache/v1/platform/devices/cuda/ipc_wrapper.py
+  h_ed9443f8f568be 36,42-43,55,132,176,186-193,195-196,200-204,206-212,250-254,261,349,475,611,623,625
+lmcache/v1/platform/devices/cuda/timeline_semaphore_event_ipc.py
+  h_ed9443f8f568be 54,217
+lmcache/v1/platform/devices/gcu/cache_context.py
+  h_ed9443f8f568be 423,544-547
+lmcache/v1/platform/devices/gcu/device_ops.py
+  h_ed9443f8f568be 35,39-42,204,213-227,417-457
+lmcache/v1/platform/devices/gcu/ipc_wire.py
+  h_ed9443f8f568be 1-24
+lmcache/v1/platform/devices/gcu/ipc_wrapper.py
+  h_ed9443f8f568be 7-8,29,36,45,157
+lmcache/v1/platform/devices/musa/cache_context.py
+  h_ed9443f8f568be 29,254,493-496
+lmcache/v1/platform/devices/musa/format_capabilities.py
+  h_ed9443f8f568be 31-32,46-47
+lmcache/v1/platform/devices/musa/ipc_wire.py
+  h_ed9443f8f568be 2,4-5,7-8,11-12,15,17-41
+lmcache/v1/platform/devices/musa/ipc_wrapper.py
+  h_ed9443f8f568be 18,27,235,302
+lmcache/v1/platform/devices/npu/__init__.py
+  h_ed9443f8f568be 9-12,86-94
+lmcache/v1/platform/devices/npu/cache_context.py
+  h_ed9443f8f568be 17,29,39-42,100-102,106-107,245,279,487-490
+lmcache/v1/platform/devices/npu/device_ops.py
+  h_ed9443f8f568be 2,5-11,18,27,30-32,35-37,77-80,82-94,99-109,112-113,115-149,160-162,255-259,266-267,275-278
+lmcache/v1/platform/devices/npu/event_ipc.py
+  h_ed9443f8f568be 40-41,58-85
+lmcache/v1/platform/devices/npu/ipc_wire.py
+  h_ed9443f8f568be 1-40
+lmcache/v1/platform/devices/npu/ipc_wrapper.py
+  h_ed9443f8f568be 27,31,33,55,141
+lmcache/v1/platform/devices/npu/pin_memory.py
+  h_ed9443f8f568be 51
+lmcache/v1/platform/devices/rbln/__init__.py
+  h_ed9443f8f568be 34,59-76
+lmcache/v1/platform/devices/rbln/device_ops.py
+  h_ed9443f8f568be 66,75-79
+lmcache/v1/platform/devices/rbln/pin_memory.py
+  h_ed9443f8f568be 2-5,8-10,14-15,19,22-24,27-28,30-31,33-68,72-73,75-76,79-81,83-88,90-117,119-120,122-148
+lmcache/v1/platform/devices/rocm/__init__.py
+  h_ed9443f8f568be 11,18,21-22,32-80,93-100
+lmcache/v1/platform/devices/rocm/event_ipc.py
+  h_ed9443f8f568be 1-97
+lmcache/v1/platform/devices/rocm/ipc_wire.py
+  h_ed9443f8f568be 2,5,7-9
+lmcache/v1/platform/devices/rocm/ipc_wrapper.py
+  h_ed9443f8f568be 17,23
+lmcache/v1/platform/devices/xpu/__init__.py
+  h_ed9443f8f568be 7-9,17-22,33-34,43-53,74-99,109-131
+lmcache/v1/platform/devices/xpu/cache_context.py
+  h_ed9443f8f568be 2-26,29-31,34,37-41,43-47,49-51,53-56,58,61-62,65,68,70,73-74,76-82,84-88,90-95,98-99,101-106,109-110,112-115,117-119,121-122,124-133,136-144,149-161,164-187,189-198,200-203,205-208,210-213,215-217,219-220,222-229,231-233,235-238,241-248,250-253,256-259,261-278,280-282,284-288,290-299,301-315,317-322,325-326,328,330-342,345-353,355-356,358-371,373-404,406-444,446-455,457-468,471-472,475,477-479,481-517,519-522,524-527,529-531,533-534,536-539,541-544,547-548,550-554,557-560,562-565,567-579,582-586,588-591,593-598,600-602,604-613
+lmcache/v1/platform/devices/xpu/device_ops.py
+  h_ed9443f8f568be 14,17-19,22,24-30,34-50,55-120,128-129,135-169
+lmcache/v1/platform/devices/xpu/ipc_wire.py
+  h_ed9443f8f568be 1-30
+lmcache/v1/platform/devices/xpu/ipc_wrapper.py
+  h_ed9443f8f568be 1-375
+lmcache/v1/platform/devices/xpu/tensor_from_ptr.py
+  h_ed9443f8f568be 1-191
+lmcache/v1/platform/fd_channel.py
+  h_ed9443f8f568be 358-359
+lmcache/v1/platform/torch_ops/ipc.py
+  h_ed9443f8f568be 2,5,8-9,11-12,15-18,21-23,26-28,30-32,34,36
+lmcache/v1/platform/torch_ops/mem_alloc.py
+  h_ed9443f8f568be 123-135
+lmcache/v1/platform/torch_ops/mp_mem_kernels.py
+  h_ed9443f8f568be 58,112,184,191,389,605,616
+lmcache/v1/platform/transfer_mode.py
+  h_ed9443f8f568be 19
+lmcache/v1/server_common/memory/allocators/devdax_memory_allocator.py
+  h_ed9443f8f568be 26-29
+lmcache/v1/server_common/memory/allocators/gpu_memory_allocator.py
+  h_ed9443f8f568be 19-24
+lmcache/v1/server_common/memory/allocators/lazy_memory_allocator.py
+  h_ed9443f8f568be 14,22-24
+lmcache/v1/server_common/memory/allocators/mixed_memory_allocator.py
+  h_ed9443f8f568be 21-27,62-70,94-96
+lmcache/v1/server_common/memory/allocators/pin_memory_allocator.py
+  h_ed9443f8f568be 18-23,35-42,62-64
+lmcache/v1/server_common/memory/allocators/tensor_memory_allocator.py
+  h_ed9443f8f568be 33,41-43,56
+lmcache/v1/server_common/rpc_utils.py
+  h_ed9443f8f568be 11-12,14-15
+lmcache/v1/transport/auth.py
+  h_ed9443f8f568be 73
+lmcache/v1/transport/errors.py
+  h_ed9443f8f568be 2,7-48
+lmcache/v1/transport/futures.py
+  h_ed9443f8f568be 174-175
+lmcache/v1/transport/grpc/_proto_gen/.gitignore
+  h_ed9443f8f568be 5
+lmcache/v1/transport/grpc/_proto_gen/__init__.py
+  h_ed9443f8f568be 4,11
+lmcache/v1/transport/grpc/_proto_gen/_generate.py
+  h_ed9443f8f568be 4-9,32-34,47-49,59-76,98-103,155,162-172,178,190
+lmcache/v1/transport/grpc/_proto_gen/cache_server/__init__.py
+  h_ed9443f8f568be 2
+lmcache/v1/transport/grpc/_proto_gen/cache_server/client/__init__.py
+  h_ed9443f8f568be 1-2
+lmcache/v1/transport/grpc/_proto_gen/cache_server/p2p/__init__.py
+  h_ed9443f8f568be 1-2
+lmcache/v1/transport/grpc/codecs/p2p.py
+  h_ed9443f8f568be 8
+lmcache/v1/transport/grpc/descriptors.py
+  h_ed9443f8f568be 48,63-64
+lmcache/v1/transport/grpc/protos/cache_server/client/engine_driven_service.proto
+  h_ed9443f8f568be 37,47-48
+lmcache/v1/transport/grpc/protos/cache_server/client/lmcache_driven_service.proto
+  h_ed9443f8f568be 21,29-34
+lmcache/v1/transport/grpc/protos/cache_server/client/management_service.proto
+  h_ed9443f8f568be 46-54,69-96,98,104,107-108
+lmcache/v1/transport/grpc/protos/cache_server/client/qstore_service.proto
+  h_ed9443f8f568be 10,81
+lmcache/v1/transport/grpc/utils.py
+  h_ed9443f8f568be 11,20,28-29
+lmcache/v1/transport/request_client.py
+  h_ed9443f8f568be 20,35-46,60,69-71,77-79,188,227,230,235-241,250-263
+lmcache/v1/transport/tensor_wire.py
+  h_ed9443f8f568be 109
+operator/config/samples/lmcache_v1alpha1_lmcacheengine.yaml
+  h_ed9443f8f568be 17
+operator/test/e2e/cacheblend_integration_smoke_test.go
+  h_ed9443f8f568be 222
+operator/test/utils/http.go
+  h_ed9443f8f568be 140
+pyproject.toml
+  h_ed9443f8f568be 15,124,197-214,227,235
+pyproject_client.toml
+  h_ed9443f8f568be 1-111
+requirements/build.txt
+  h_ed9443f8f568be 7
+requirements/client.txt
+  h_ed9443f8f568be 1-15
+requirements/common.txt
+  h_ed9443f8f568be 18,21,31
+requirements/valkey.txt
+  h_ed9443f8f568be 1-5
+rust/core/.gitignore
+  h_ed9443f8f568be 1
+rust/core/Cargo.lock
+  h_ed9443f8f568be 1-203
+rust/core/Cargo.toml
+  h_ed9443f8f568be 1-20
+rust/core/README.md
+  h_ed9443f8f568be 1-39
+rust/core/build.rs
+  h_ed9443f8f568be 1-5
+rust/core/src/lib.rs
+  h_ed9443f8f568be 1-11
+rust/core/src/object_key_identity.rs
+  h_ed9443f8f568be 1-156
+rust/raw_block/README.md
+  h_ed9443f8f568be 69-74
+rust/raw_block/src/align.rs
+  h_ed9443f8f568be 1-8
+rust/raw_block/src/aligned_buf.rs
+  h_ed9443f8f568be 1-61
+rust/raw_block/src/lib.rs
+  h_ed9443f8f568be 38-52
+rust/raw_block/src/posix.rs
+  h_ed9443f8f568be 1-140
+rust/raw_block/src/sys.rs
+  h_ed9443f8f568be 1-142
+setup.py
+  h_ed9443f8f568be 13,98-103,127-155,162-165
+setup_extensions/build_profiles/ascend.py
+  h_ed9443f8f568be 2,4-7,9-30,33-35,37-41,43-47,49-50,55-57,59-60,62-388,392,398-410,412-422,424-427,429-433,435-437,439,444,449-450
+setup_extensions/build_profiles/cuda.py
+  h_ed9443f8f568be 157
+setup_extensions/build_profiles/sycl.py
+  h_ed9443f8f568be 61
+setup_extensions/policy.py
+  h_ed9443f8f568be 231-254
+tests/README.md
+  h_ed9443f8f568be 10,12,19-20,22
+tests/ci/test_classify_runner_failure.py
+  h_ed9443f8f568be 102,143,183
+tests/ci/test_deprecated_pr_guard.py
+  h_ed9443f8f568be 1-302
+tests/ci/test_ensure_rust.py
+  h_ed9443f8f568be 4-5,11-34,37-52,55,57-63
+tests/ci/test_multiprocess_split.py
+  h_ed9443f8f568be 11,68,82,90-96,101
+tests/ci/test_weekly_full_build.py
+  h_ed9443f8f568be 21,56-60,143,183,304-383,444-495
+tests/cli/commands/bench/engine_bench/interactive/test_back.py
+  h_ed9443f8f568be 7,54
+tests/cli/commands/bench/engine_bench/test_config.py
+  h_ed9443f8f568be 194
+tests/cli/commands/bench/quality_bench/test_analyze_stage.py
+  h_ed9443f8f568be 104,144-146
+tests/cli/commands/bench/quality_bench/test_run_stage.py
+  h_ed9443f8f568be 25,263-265,322,482-484,514-516,551-575
+tests/cli/commands/bench/server_bench/__init__.py
+  h_ed9443f8f568be 1
+tests/cli/commands/bench/server_bench/test_server_bench.py
+  h_ed9443f8f568be 15,39,47-52,485-512,674,693,796-799,801-804,806-809,811-818,820-822,943,1025,1204,1468,1493
+tests/cli/commands/bench/server_bench/test_server_bench_allocator.py
+  h_ed9443f8f568be 14,16,26-28,36,40-43,47,52-96
+tests/cli/commands/bench/server_bench/test_server_bench_bindings.py
+  h_ed9443f8f568be 56,63,65,85-86,104-115
+tests/cli/commands/bench/server_bench/test_server_bench_cases.py
+  h_ed9443f8f568be 5-6,18,179,218,313-372,601-732
+tests/cli/commands/bench/server_bench/test_server_bench_cli.py
+  h_ed9443f8f568be 14,17,32
+tests/cli/commands/bench/server_bench/test_server_bench_transfers.py
+  h_ed9443f8f568be 57
+tests/cli/commands/bench/test_bench_command.py
+  h_ed9443f8f568be 605
+tests/cli/commands/bench/test_trace_analyze_command.py
+  h_ed9443f8f568be 40-49,91-140
+tests/cli/commands/query/__init__.py
+  h_ed9443f8f568be 1
+tests/cli/commands/query/test_query.py
+  h_ed9443f8f568be 7,18,25,248-314
+tests/cli/commands/query/test_request.py
+  h_ed9443f8f568be 61-96
+tests/cli/commands/quota/__init__.py
+  h_ed9443f8f568be 1
+tests/cli/commands/quota/test_quota.py
+  h_ed9443f8f568be 82,104-106,127-129,148
+tests/cli/commands/test_base.py
+  h_ed9443f8f568be 1-69
+tests/cli/commands/test_coordinator.py
+  h_ed9443f8f568be 76-78,102-103,116-119,132-133,168-169,254-255,319-320
+tests/cli/commands/test_describe.py
+  h_ed9443f8f568be 6,8,12,15,24,656-658,660-670,673-706,708-843,890-891,955-956,990-1113
+tests/cli/commands/test_memory.py
+  h_ed9443f8f568be 4-5,7,14,18-64
+tests/cli/commands/test_server.py
+  h_ed9443f8f568be 5-6,19,21,23,26-36,175-204,254-277,317-439
+tests/cli/conftest.py
+  h_ed9443f8f568be 11-15,26-32,36-95
+tests/cli/lmcache_auth.py
+  h_ed9443f8f568be 2-6,9-14,17-20,22-28,30-39,42-43,46-49,52-55,57-60,62-65,68-72,75-77,79-80,82-83,85-121,124-125,127-129,131-132,135-137,139-142,144-145,147-159
+tests/cli/test_api_key_auth.py
+  h_ed9443f8f568be 1-626
+tests/integration/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/atom/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/atom/test_atom_conformance_cpu.py
+  h_ed9443f8f568be 1-363
+tests/integration/atom/test_atom_connector_conversion.py
+  h_ed9443f8f568be 1-462
+tests/integration/atom/test_atom_mp_adapter.py
+  h_ed9443f8f568be 102,117,157,164,172,176-195,208,220-246,391,735,809,1056,1133-1153
+tests/integration/sglang/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/sglang/test_unified_sglang_kv_adapter.py
+  h_ed9443f8f568be 453-1001
+tests/integration/sglang/test_unified_sglang_mp_connector.py
+  h_ed9443f8f568be 5,9,31,35,45-52,61-70,77-78,80-81,84-85,107,143-343,396-399,462-464,467,478,504-506,530,542-543,754-770,859-864,869,1767-1817,1855-1984
+tests/integration/tensorrt_llm/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/tensorrt_llm/test_tensorrt_mp_adapter.py
+  h_ed9443f8f568be 7,102-129,193-287
+tests/integration/vllm/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/vllm/experimental/__init__.py
+  h_ed9443f8f568be 1
+tests/integration/vllm/lazy_offload/test_eviction_aware_policy.py
+  h_ed9443f8f568be 33
+tests/integration/vllm/lazy_offload/test_fake_block_pool.py
+  h_ed9443f8f568be 24
+tests/integration/vllm/lazy_offload/test_mp_connector.py
+  h_ed9443f8f568be 38,49-51,226-227,229,241-244,559-641,790-846
+tests/integration/vllm/lazy_offload/test_offload_manager.py
+  h_ed9443f8f568be 49
+tests/integration/vllm/test_mp_connector_api_key_file.py
+  h_ed9443f8f568be 42
+tests/integration/vllm/test_mp_connector_autostart.py
+  h_ed9443f8f568be 22-25
+tests/integration/vllm/test_mp_connector_kv_roles.py
+  h_ed9443f8f568be 9-12,36,45,58-59,87-89,147-151,154,161,171,183,210,218-477,542,736-754,812,989-992,1043,1405-1765
+tests/integration/vllm/test_mp_connector_lora_keys.py
+  h_ed9443f8f568be 187
+tests/integration/vllm/test_mp_connector_mm_keys.py
+  h_ed9443f8f568be 154-155,187-188,191,250,265-296,327
+tests/integration/vllm/test_mp_connector_prompt_embeds_keys.py
+  h_ed9443f8f568be 1-108
+tests/integration/vllm/test_mp_connector_swa_replay.py
+  h_ed9443f8f568be 1-37
+tests/integration/vllm/test_mp_connector_unfull_chunk.py
+  h_ed9443f8f568be 5-7,12,17-27,31-76,78,86-90,143-234,522-586,592,621-650,652-655,660,671,683,686-691,703-949,955,958-959,1012,1021
+tests/integration/vllm/test_mp_kv_dtype_tag.py
+  h_ed9443f8f568be 1-156
+tests/integration/vllm/test_mp_nonblocking_lookup.py
+  h_ed9443f8f568be 137
+tests/integration/vllm/test_mp_server_autostart.py
+  h_ed9443f8f568be 54,73-74,76,79,100-102,228-230,237,247,298,324,453,458,489,493,537,542,569,574,609,618-646,651,662,665,673,701,716,728,739,742-744,752,756,766-767,776,779-781,787,809,817
+tests/integration/vllm/test_mp_store_pins.py
+  h_ed9443f8f568be 1-164
+tests/integration/vllm/test_mp_tracker_store_bound.py
+  h_ed9443f8f568be 51-53,55-58,101-126
+tests/integration/vllm/test_prompt_embeds_hash_utils.py
+  h_ed9443f8f568be 1-83
+tests/integration/vllm/test_vllm_kv_cache_group_edits.py
+  h_ed9443f8f568be 410,428-473
+tests/integration/vllm/test_vllm_kv_cache_groups.py
+  h_ed9443f8f568be 51,854-865,869-870,873-874,878-880,883-892,894-895
+tests/integration/vllm/test_vllm_mp_adapter.py
+  h_ed9443f8f568be 2,7,34,38,50,62-63,210,221-223,266,301-317,319,321-328,333,335,337,340-341,344,361,363,376,456-536,625,630,665,709,727,731-732,741,743,749-751,757,764,769,777,779,787-789,795,803,814,820,837,859,884,917,919,936-943,945,948-950,966-967,971-975,1226,1228,1435-1459,1580-1649,1757-1796,1982,2092,2094,2341,2343,2373
+tests/lmcache_frontend/dashboard_test_utils.cjs
+  h_ed9443f8f568be 13-26,30-32,37-40,51,55,74
+tests/lmcache_frontend/test_clear_selection.cjs
+  h_ed9443f8f568be 1-165
+tests/lmcache_frontend/test_config_read.cjs
+  h_ed9443f8f568be 1-43
+tests/lmcache_frontend/test_node_management.cjs
+  h_ed9443f8f568be 47,62-64,87-242
+tests/lmcache_frontend/test_node_management_api.py
+  h_ed9443f8f568be 1-274
+tests/lmcache_frontend/test_node_management_browser.py
+  h_ed9443f8f568be 1-81
+tests/native/storage_backends/hf3fs/hf3fs_mock.cpp
+  h_ed9443f8f568be 70-71
+tests/native/storage_backends/hf3fs/sdk/hf3fs_usrbio.h
+  h_ed9443f8f568be 34
+tests/native/storage_backends/hf3fs/test_peer_delete.cpp
+  h_ed9443f8f568be 58-59
+tests/native/storage_backends/hf3fs/test_roundtrip.cpp
+  h_ed9443f8f568be 29,59-69
+tests/sdk/test_qring_for_qkv.py
+  h_ed9443f8f568be 119,122,132,137,141-145,148,283,298,353,363,368,371,376,397,417,431-534
+tests/sdk/test_qringbuffer_ring.py
+  h_ed9443f8f568be 16,19,161,163-164,175,182-219,222-239,242-287,289-303
+tests/sdk/test_qringbuffer_row_mapping.py
+  h_ed9443f8f568be 26-29,54-64,68,115-129,139-141,156-158,182-185,253,284-307,310-336,350
+tests/sdk/test_query_segment_keys.py
+  h_ed9443f8f568be 1-396
+tests/sdk/test_request.py
+  h_ed9443f8f568be 22,59,61-69,71,74-78
+tests/skills/test_pr_explainer_html.py
+  h_ed9443f8f568be 1-63
+tests/test_build_profiles_ascend.py
+  h_ed9443f8f568be 1-253
+tests/test_module_deps.py
+  h_ed9443f8f568be 1-107
+tests/test_usage_telemetry.py
+  h_ed9443f8f568be 207,220,231,255,269,274,281,289,304,334,351
+tests/test_utils.py
+  h_ed9443f8f568be 18
+tests/tools/test_cache_simulator.py
+  h_ed9443f8f568be 194-212
+tests/tools/test_trace_analyze.py
+  h_ed9443f8f568be 165-180,236-259
+tests/v1/client/test_async_engine_driven_transfer_context.py
+  h_ed9443f8f568be 432
+tests/v1/client/test_registration_heartbeat.py
+  h_ed9443f8f568be 1-65
+tests/v1/client/test_transfer_ctx_guard.py
+  h_ed9443f8f568be 27,29
+tests/v1/client/transfer_context/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/client/transfer_context/test_engine_driven_async_copy_lifetime.py
+  h_ed9443f8f568be 11-13
+tests/v1/client/transfer_context/test_engine_driven_device_dispatch.py
+  h_ed9443f8f568be 102,115
+tests/v1/client/transfer_context/test_inline_paging.py
+  h_ed9443f8f568be 14-16
+tests/v1/client/transport/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/client/transport/grpc_impl/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/client/transport/grpc_impl/test_client.py
+  h_ed9443f8f568be 42-43
+tests/v1/client/transport/grpc_impl/test_grpc_real_server.py
+  h_ed9443f8f568be 19
+tests/v1/common/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/common/kv_format/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/common/kv_format/test_kv_format_classification.py
+  h_ed9443f8f568be 138,140
+tests/v1/common/kv_format/test_kv_format_specs.py
+  h_ed9443f8f568be 59,292-293
+tests/v1/common/test_bloom_filter.py
+  h_ed9443f8f568be 3,13
+tests/v1/common/test_frozen_dict.py
+  h_ed9443f8f568be 8
+tests/v1/common/test_json_utils.py
+  h_ed9443f8f568be 3,19
+tests/v1/common/test_relocated_modules.py
+  h_ed9443f8f568be 1-36
+tests/v1/distributed/bitmap_ops/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/borrowing_mock.py
+  h_ed9443f8f568be 5,75-81,118-120,191-194,240
+tests/v1/distributed/eviction_policy/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/eviction_policy/test_arc_eviction_policy.py
+  h_ed9443f8f568be 5,8,87-139,277-353
+tests/v1/distributed/l1_manager/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l1_manager/test_l1_interface.py
+  h_ed9443f8f568be 6-7,108-147,214-244
+tests/v1/distributed/l1_manager/test_l1_owner.py
+  h_ed9443f8f568be 24-26
+tests/v1/distributed/l1_manager/test_shadow_l1_manager.py
+  h_ed9443f8f568be 5,70,77-78,160,162,183-190,196-197
+tests/v1/distributed/l2_adapters/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/aerospike/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/aerospike/test_aerospike_l2_adapter_config.py
+  h_ed9443f8f568be 99-117
+tests/v1/distributed/l2_adapters/bigtable/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/dax/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/dax/test_dax_core_close.py
+  h_ed9443f8f568be 17
+tests/v1/distributed/l2_adapters/dax/test_dax_l2_adapter.py
+  h_ed9443f8f568be 10,40,58-60,434-670,724-728,738,754-755,757,761-762,764,770,774-776,780-785,791,793-795,799,803-805,814-815,817
+tests/v1/distributed/l2_adapters/dax/test_dax_l2_integration.py
+  h_ed9443f8f568be 32,44-47
+tests/v1/distributed/l2_adapters/fault_inject/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/fs/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/fs/fs_crash/__init__.py
+  h_ed9443f8f568be 1-2
+tests/v1/distributed/l2_adapters/fs/fs_crash/child.py
+  h_ed9443f8f568be 1-115
+tests/v1/distributed/l2_adapters/fs/test_fs_crash_consistency.py
+  h_ed9443f8f568be 1-75
+tests/v1/distributed/l2_adapters/fs/test_fs_l2_adapter_delete.py
+  h_ed9443f8f568be 53-55,234-269
+tests/v1/distributed/l2_adapters/fs/test_fs_l2_adapter_odirect.py
+  h_ed9443f8f568be 53-55
+tests/v1/distributed/l2_adapters/fs/test_fs_l2_adapter_store_batch.py
+  h_ed9443f8f568be 1-186
+tests/v1/distributed/l2_adapters/fs_native/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/fs_native/test_fs_native_l2_adapter.py
+  h_ed9443f8f568be 2,13,17,19-27,51-78,351-364,399-456
+tests/v1/distributed/l2_adapters/gdr_peer/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/gdr_peer/test_gdr_peer_l2_adapter.py
+  h_ed9443f8f568be 1-450
+tests/v1/distributed/l2_adapters/hf3fs/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/hf3fs/test_hf3fs_l2_adapter.py
+  h_ed9443f8f568be 22,43,236,280,283-284,290-294,297,301-303,306-307,313-320,325,353,843,973,1165,1261
+tests/v1/distributed/l2_adapters/hfbucket/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/mock/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/mooncake_store/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/native_connector/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/native_connector/test_native_connector_l2_adapter.py
+  h_ed9443f8f568be 11,13,49-103,1244-1256,1258-1288,1290-1309,1311-1322,1324,1329,1332,1334,1547-1589
+tests/v1/distributed/l2_adapters/nixl_native/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/nixl_store/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/nixl_store/test_nixl_store_dynamic_l2_adapter.py
+  h_ed9443f8f568be 16,216,238,1285-1357
+tests/v1/distributed/l2_adapters/nixl_store/test_nixl_store_l2_adapter.py
+  h_ed9443f8f568be 10,12,43,45,394,504-581,1104-1233
+tests/v1/distributed/l2_adapters/p2p/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/p2p/test_p2p_l2_adapter.py
+  h_ed9443f8f568be 7-8,38-41,103-108,396,670,1191-1771
+tests/v1/distributed/l2_adapters/p2p/test_p2p_l2_adapter_integration.py
+  h_ed9443f8f568be 565-584
+tests/v1/distributed/l2_adapters/raw_block/test_core.py
+  h_ed9443f8f568be 23,29,39,840-846,860-861,864,869,1364-1379,1384-1390,1394,1403-1409,1522-1524,1574-1576,1602-1631,2359,2361-2370,2380-2382
+tests/v1/distributed/l2_adapters/raw_block/test_device.py
+  h_ed9443f8f568be 18
+tests/v1/distributed/l2_adapters/raw_block/test_fdp_checkpoint_probe.py
+  h_ed9443f8f568be 17
+tests/v1/distributed/l2_adapters/raw_block/test_fdp_status_probe.py
+  h_ed9443f8f568be 8
+tests/v1/distributed/l2_adapters/raw_block/test_raw_block_contract.py
+  h_ed9443f8f568be 1-179
+tests/v1/distributed/l2_adapters/raw_block/test_raw_block_l2_adapter.py
+  h_ed9443f8f568be 37
+tests/v1/distributed/l2_adapters/raw_block/test_raw_block_l2_adapter_io.py
+  h_ed9443f8f568be 16
+tests/v1/distributed/l2_adapters/raw_block/test_raw_block_queue_pressure.py
+  h_ed9443f8f568be 6,11-15,18-21,33-44
+tests/v1/distributed/l2_adapters/raw_block/test_spdk.py
+  h_ed9443f8f568be 1-813
+tests/v1/distributed/l2_adapters/resp/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/resp/test_resp_env_vars.py
+  h_ed9443f8f568be 105-133
+tests/v1/distributed/l2_adapters/s3/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/sagemaker_hyperpod/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/valkey/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/l2_adapters/valkey/test_valkey_env_vars.py
+  h_ed9443f8f568be 1-78
+tests/v1/distributed/l2_adapters/valkey/test_valkey_l2_adapter.py
+  h_ed9443f8f568be 611,620,623
+tests/v1/distributed/l2_adapters/valkey/test_valkey_worker_pool.py
+  h_ed9443f8f568be 3,356-381
+tests/v1/distributed/memory_manager/test_l1_memory_desc.py
+  h_ed9443f8f568be 15-20
+tests/v1/distributed/memory_manager/test_l1_memory_manager.py
+  h_ed9443f8f568be 32,36-37,690-776
+tests/v1/distributed/memory_manager/test_l1_mlock.py
+  h_ed9443f8f568be 2,6,8,87-99,105,132-158
+tests/v1/distributed/rust_core_contract/test_rust_object_key_identity.py
+  h_ed9443f8f568be 1-81
+tests/v1/distributed/serde/test_fp8.py
+  h_ed9443f8f568be 26-46,113-205
+tests/v1/distributed/shared_l1/test_region_mapping.py
+  h_ed9443f8f568be 24-26
+tests/v1/distributed/storage_controllers/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/distributed/storage_controllers/test_prefetch_controller.py
+  h_ed9443f8f568be 37,144-145,154-155,359-398,909-963,1039-1042,1067-1071,1578-1589,1614-1618,2497,2538-2729
+tests/v1/distributed/storage_controllers/test_store_controller.py
+  h_ed9443f8f568be 24-28,356-391
+tests/v1/distributed/test_devdax_l1_allocator.py
+  h_ed9443f8f568be 56-58,64-66,849-856,858,860-861
+tests/v1/distributed/test_devdax_l1_reconfigure_integration.py
+  h_ed9443f8f568be 43-45,59-62
+tests/v1/distributed/test_distributed_storage_manager.py
+  h_ed9443f8f568be 7,425-448
+tests/v1/distributed/test_fs_l2_adapter_keys.py
+  h_ed9443f8f568be 16-18,23,44,49,54,62,75,87,97,100,104,107,115,355-381
+tests/v1/distributed/test_key_codec.py
+  h_ed9443f8f568be 10,16,25-42
+tests/v1/distributed/test_long_name_fallback.py
+  h_ed9443f8f568be 1-130
+tests/v1/distributed/test_memory_capacity.py
+  h_ed9443f8f568be 47-49,53
+tests/v1/distributed/test_multi_l1.py
+  h_ed9443f8f568be 271-275
+tests/v1/distributed/test_namespace_codecs.py
+  h_ed9443f8f568be 7,18,21,51-100,104,106-107,121,127-135,137-138,141-254
+tests/v1/distributed/test_object_key_identity.py
+  h_ed9443f8f568be 17,19,24-44
+tests/v1/distributed/test_p2p.py
+  h_ed9443f8f568be 5-6,12,15,22,49-56,180,182-184,188,190,249,279,313-422
+tests/v1/distributed/test_prefetch_task_spec.py
+  h_ed9443f8f568be 208-243
+tests/v1/distributed/test_unfull_chunk_l1.py
+  h_ed9443f8f568be 1-324
+tests/v1/distributed/transfer_channel/test_api.py
+  h_ed9443f8f568be 73,75
+tests/v1/distributed/transfer_channel/test_mooncake_te_impl.py
+  h_ed9443f8f568be 1-582
+tests/v1/distributed/transfer_channel/test_nixl_impl.py
+  h_ed9443f8f568be 123-142
+tests/v1/gpu_connector/gds_backends/test_base.py
+  h_ed9443f8f568be 109,122-123,138,150-151,252-258
+tests/v1/gpu_connector/gds_backends/test_cufile.py
+  h_ed9443f8f568be 6,9,14,18,56-179,339-351
+tests/v1/gpu_connector/gds_backends/test_discovery.py
+  h_ed9443f8f568be 27,62
+tests/v1/gpu_connector/gds_backends/test_file.py
+  h_ed9443f8f568be 6,43,51-56
+tests/v1/gpu_connector/gds_backends/test_nds.py
+  h_ed9443f8f568be 1-516
+tests/v1/gpu_connector/gds_backends/test_nds_libnds.py
+  h_ed9443f8f568be 1-677
+tests/v1/gpu_connector/gds_backends/test_opends.py
+  h_ed9443f8f568be 1-249
+tests/v1/gpu_connector/gds_fakes.py
+  h_ed9443f8f568be 1-118
+tests/v1/gpu_connector/test_gds_aligned_io.py
+  h_ed9443f8f568be 2-9,11,15-126,128-182,184-208,210-258
+tests/v1/gpu_connector/test_gds_context.py
+  h_ed9443f8f568be 8-10,17,71-75,77-106,145-149,169-170,186-187,206-208,224-225,450-462,475,520,526,555,565,610-611,627-683
+tests/v1/inprocess_contract/test_connector_apis.py
+  h_ed9443f8f568be 1-61
+tests/v1/inprocess_contract/test_device_kernels.py
+  h_ed9443f8f568be 1-315
+tests/v1/memory_orchestrator/test_codec.py
+  h_ed9443f8f568be 17
+tests/v1/memory_orchestrator/test_pooling_pressure.py
+  h_ed9443f8f568be 42,44-47
+tests/v1/memory_orchestrator/test_server.py
+  h_ed9443f8f568be 7,10,45-46,434-572
+tests/v1/mp_coordinator/controllers/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/mp_coordinator/controllers/test_prefetch_manager.py
+  h_ed9443f8f568be 33-34,51-56,84-89,133-138,178-183
+tests/v1/mp_coordinator/ingest/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/mp_coordinator/mp_server_harness.py
+  h_ed9443f8f568be 52-55,263-265,552
+tests/v1/mp_coordinator/persistence/test_metadata_write_failure.py
+  h_ed9443f8f568be 20-23,58-59
+tests/v1/mp_coordinator/test_api.py
+  h_ed9443f8f568be 35-36,38,41,44,47-51,53-64
+tests/v1/mp_coordinator/test_cache_api.py
+  h_ed9443f8f568be 9,28,33-37,119-186,219-220,363-366,368-377,380-387,389,391-396,487,490-493,521-522,626-630,794-796,887-890,899-954,970-1118
+tests/v1/mp_coordinator/test_cli_http_logging.py
+  h_ed9443f8f568be 1-137
+tests/v1/mp_coordinator/test_config.py
+  h_ed9443f8f568be 30-34
+tests/v1/mp_coordinator/test_eviction_controller.py
+  h_ed9443f8f568be 637-638,1004-1059
+tests/v1/mp_coordinator/test_health.py
+  h_ed9443f8f568be 6,11,47-54,62-68
+tests/v1/mp_coordinator/test_http_auth.py
+  h_ed9443f8f568be 263
+tests/v1/mp_coordinator/test_main.py
+  h_ed9443f8f568be 64,69-80
+tests/v1/mp_coordinator/test_mp_server_e2e.py
+  h_ed9443f8f568be 238-264,385-434
+tests/v1/mp_coordinator/test_registrar.py
+  h_ed9443f8f568be 17,45,69
+tests/v1/mp_coordinator/utils/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/mp_coordinator/views/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/mp_coordinator/views/test_key_directory.py
+  h_ed9443f8f568be 1020-1052
+tests/v1/mp_observability/subscribers/tracing/test_cb_server.py
+  h_ed9443f8f568be 24,65,158-159
+tests/v1/mp_observability/subscribers/tracing/test_mp_server.py
+  h_ed9443f8f568be 26,95,177-178,246-247,269,320,375-376,443-444,466,510
+tests/v1/mp_observability/test_otel_init.py
+  h_ed9443f8f568be 6,9,12-13,22,28-30,44-51,176-227,289-315,321,327-329,333,339-341,350,355-357,366,371-374,424-430
+tests/v1/mp_scheduler_adapter_test_utils.py
+  h_ed9443f8f568be 97
+tests/v1/multiprocess/cache_control/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/cache_control/test_key_resolver.py
+  h_ed9443f8f568be 2-3,7,9-10,22-25,28-29,33-38,41-42
+tests/v1/multiprocess/cache_control/test_prefetch_service.py
+  h_ed9443f8f568be 22-27,119,123,128-135,172-236
+tests/v1/multiprocess/dma_test_utils.py
+  h_ed9443f8f568be 1-30
+tests/v1/multiprocess/http_apis/test_cache_api.py
+  h_ed9443f8f568be 30,531-543,614-656
+tests/v1/multiprocess/http_apis/test_l1_reconfigure_api.py
+  h_ed9443f8f568be 13-14,156-157
+tests/v1/multiprocess/http_apis/test_reconfigure_api.py
+  h_ed9443f8f568be 23-26,258-260
+tests/v1/multiprocess/modules/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/modules/blend/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/modules/blend/test_blend_observability.py
+  h_ed9443f8f568be 19-21,26,215,289,368,425-475
+tests/v1/multiprocess/modules/blend/test_blend_retrieve.py
+  h_ed9443f8f568be 132,717,721
+tests/v1/multiprocess/modules/blend/test_blend_rope.py
+  h_ed9443f8f568be 290-312,459-557
+tests/v1/multiprocess/modules/event_ipc_test_utils.py
+  h_ed9443f8f568be 1-90
+tests/v1/multiprocess/modules/test_abandoned_lookup.py
+  h_ed9443f8f568be 1-135
+tests/v1/multiprocess/modules/test_apc_covered_lookup.py
+  h_ed9443f8f568be 83-84,96-97,99-101,293-297,357
+tests/v1/multiprocess/modules/test_event_ipc_handle_path.py
+  h_ed9443f8f568be 17,19-24,41,63-65,75-79,130,132,143,166,181,190,217,236,254
+tests/v1/multiprocess/modules/test_ipc_memory_reclaim.py
+  h_ed9443f8f568be 24-26,31,64,98,121-151,275-293
+tests/v1/multiprocess/modules/test_kv_event_load_origin.py
+  h_ed9443f8f568be 1-316
+tests/v1/multiprocess/modules/test_l1_owner_completion.py
+  h_ed9443f8f568be 17,58,114-115,127-131,133,135,137,140-141,156,159-160
+tests/v1/multiprocess/modules/test_lmcache_driven_layout_registry.py
+  h_ed9443f8f568be 91,103,140-143,202-215,399-452
+tests/v1/multiprocess/modules/test_lmcache_driven_missing_registration.py
+  h_ed9443f8f568be 40,60-62
+tests/v1/multiprocess/modules/test_lookup_hybrid_prefix_retention.py
+  h_ed9443f8f568be 2-10,13-14,17-22,24-25,27,30-31,34-35,38-48,52-57,60-62,65-75,77-81,84-85,87-88,91-92,95,97-104,107-110,113-115,118-154,156,158-161,164-165,167-171,173-193,195,197-199
+tests/v1/multiprocess/modules/test_lookup_load_policy.py
+  h_ed9443f8f568be 58,60-64,66
+tests/v1/multiprocess/modules/test_lookup_outcome_attribution.py
+  h_ed9443f8f568be 29,131-134,136-137,140-141,146,148-150
+tests/v1/multiprocess/modules/test_lookup_request_trace.py
+  h_ed9443f8f568be 19,23-27,29
+tests/v1/multiprocess/modules/test_lookup_wait_prefetch.py
+  h_ed9443f8f568be 17,40,68,74,77,84,97
+tests/v1/multiprocess/modules/test_native_state_lookup.py
+  h_ed9443f8f568be 248,252,284-286
+tests/v1/multiprocess/modules/test_p2p_controller.py
+  h_ed9443f8f568be 16-17,26-27,100,124-126,150-190,205-219,327-384
+tests/v1/multiprocess/modules/test_query_lookup_hits.py
+  h_ed9443f8f568be 50,52,55-58,60,117,119-120,122
+tests/v1/multiprocess/modules/test_retrieve_completion.py
+  h_ed9443f8f568be 1-380
+tests/v1/multiprocess/object_group_transfer/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/object_group_transfer/test_direct_copy_planner_gpu.py
+  h_ed9443f8f568be 33,48-51,140,290,320
+tests/v1/multiprocess/object_group_transfer/test_direct_transfer_dispatch.py
+  h_ed9443f8f568be 24,26,32-38,67-68,156,159-160,164,190
+tests/v1/multiprocess/object_group_transfer/test_staged_loop.py
+  h_ed9443f8f568be 7,17-22,26,61-68,82,90
+tests/v1/multiprocess/object_group_transfer/test_transfer_engines.py
+  h_ed9443f8f568be 2,11,14,18,22,25-29,32,37-39,47-68,70,74,78,88-140,153-351,370,377-378,380,387,390,424-425,429,432
+tests/v1/multiprocess/plugin_modules/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/plugin_modules/test_qstore.py
+  h_ed9443f8f568be 19,21,24,43-45,59-63,136,139-143,169-171,193,288,347,362,386,509,562,569,571-573,576-577,581,591,630,651,734-735,737,800,852,897,902-904
+tests/v1/multiprocess/test_affinity_pool.py
+  h_ed9443f8f568be 5,14,251-372
+tests/v1/multiprocess/test_blend_store.py
+  h_ed9443f8f568be 191,680,1087
+tests/v1/multiprocess/test_cache_server.py
+  h_ed9443f8f568be 36-37,325
+tests/v1/multiprocess/test_chunk_size.py
+  h_ed9443f8f568be 2,9,12-17,19-22,25,39-48,51,56,61-62,67,69-71,74,76,79,81,83,85-87,90-97,99-100,102-105,107-136,141-144,146-190
+tests/v1/multiprocess/test_client_chunk_hashes.py
+  h_ed9443f8f568be 69,207-210,217,220-222,246-248,264,288
+tests/v1/multiprocess/test_deferred_response.py
+  h_ed9443f8f568be 1-151
+tests/v1/multiprocess/test_engine_driven_multigroup.py
+  h_ed9443f8f568be 37-38,57-63,165-166,183-184,198-199,214-215,586-587,599-600,622-623,649-650,658-659,694-695,1087-1088,1418-1419,1432-1433,1460-1461
+tests/v1/multiprocess/test_engine_driven_transfer.py
+  h_ed9443f8f568be 4,32,35,43-47,942,1432-1434,1436,1438-1442,1977-2001
+tests/v1/multiprocess/test_engine_passthroughs.py
+  h_ed9443f8f568be 11,32,35,38
+tests/v1/multiprocess/test_free_locks.py
+  h_ed9443f8f568be 39,92,145-149,152,338,362,398,417-418
+tests/v1/multiprocess/test_grpc_transport.py
+  h_ed9443f8f568be 6,76-79,97,115,151,289,458,472,613,640,664-685,687,762,781-782,950,953,973-974,1082
+tests/v1/multiprocess/test_http_quota_endpoints.py
+  h_ed9443f8f568be 7
+tests/v1/multiprocess/test_http_server.py
+  h_ed9443f8f568be 14,17,45,636-685
+tests/v1/multiprocess/test_kv_event_registration.py
+  h_ed9443f8f568be 24,29,59,69,164-202,249,262,264,271,278,310,336
+tests/v1/multiprocess/test_lmcache_driven_transfer_skip.py
+  h_ed9443f8f568be 21,25,30,33-35,162,165,167,177,229-230,346,383,412,446,475,488-529,587-601,630-651,719-750,764-765,770-787,793-796
+tests/v1/multiprocess/test_mp_extension_hooks.py
+  h_ed9443f8f568be 32,38,42-44,49-52,54-57,105,155,158,182,184,207-247,249-251,284,295
+tests/v1/multiprocess/test_native_state_alias_gpu.py
+  h_ed9443f8f568be 45,86,116
+tests/v1/multiprocess/test_nvme_dma_context.py
+  h_ed9443f8f568be 1-435
+tests/v1/multiprocess/test_packed_token_ids.py
+  h_ed9443f8f568be 11,60-73
+tests/v1/multiprocess/test_request_snapshot.py
+  h_ed9443f8f568be 2,5-7,14-27,31-35,38,40,42-46,48,50-52,54-64,66,68,70-74,76,78-91
+tests/v1/multiprocess/test_server_module_affinity_call.py
+  h_ed9443f8f568be 138,140,155,157
+tests/v1/multiprocess/test_transport_factory.py
+  h_ed9443f8f568be 2,14,44-45,49,58,61,75,78-88
+tests/v1/multiprocess/test_unfull_chunk.py
+  h_ed9443f8f568be 10,12,14,17,26,28,32-33,36,42-43,45-48,58,63,65-68,72,78,125-170,183-224,234-285,287-315,396,400,429,433,440-441,443,479-481,492,499,545-1021,1050-1055,1057-1060,1062-1066,1075,1077,1081-1084,1088-1129,1300-1317,1406-1483,1538,1543,1545-1548,1583-1584,1627-1631,1647-1658
+tests/v1/multiprocess/test_unfull_chunk_direct_copy_gpu.py
+  h_ed9443f8f568be 1-397
+tests/v1/multiprocess/test_worker_liveness.py
+  h_ed9443f8f568be 15,18,26,29,42-45,59,76-81,83-86,148-150,221-223,239-245,247,262-264,280,282,286,295,303,317,361-482,1074,1092,1094
+tests/v1/multiprocess/transport/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/transport/grpc_impl/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/multiprocess/transport/grpc_impl/test_grpc_auth.py
+  h_ed9443f8f568be 29
+tests/v1/multiprocess/transport/grpc_impl/test_grpc_handler_errors.py
+  h_ed9443f8f568be 17
+tests/v1/multiprocess/transport/grpc_impl/test_grpc_native_server.py
+  h_ed9443f8f568be 42-45,55,284,286,291-296
+tests/v1/multiprocess/transport_test_utils.py
+  h_ed9443f8f568be 13,18-19,38,93-107
+tests/v1/native_mem_alloc/cuda_runtime.h
+  h_ed9443f8f568be 1-19
+tests/v1/native_mem_alloc/test_mem_alloc.cpp
+  h_ed9443f8f568be 1-328
+tests/v1/platform/base/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/platform/base/test_device_ops.py
+  h_ed9443f8f568be 90-94
+tests/v1/platform/base/test_dma_contexts.py
+  h_ed9443f8f568be 1-174
+tests/v1/platform/base/test_ipc_wire.py
+  h_ed9443f8f568be 14-17,22-26,82-91,109,114,123-124,129-131
+tests/v1/platform/base/test_ipc_wrapper.py
+  h_ed9443f8f568be 3-4,6-16,18-19,21-23,26-28,30-31,33-74,76,78-79,81-83,86-97
+tests/v1/platform/conftest.py
+  h_ed9443f8f568be 1-14
+tests/v1/platform/devices/cpu/test_cpu_device_ops.py
+  h_ed9443f8f568be 1-16
+tests/v1/platform/devices/cpu/test_cpu_event_ipc.py
+  h_ed9443f8f568be 2,5,8-10,12-15,18-21
+tests/v1/platform/devices/cpu/test_cpu_shm.py
+  h_ed9443f8f568be 17,405-415
+tests/v1/platform/devices/cuda/test_cb_plan_executor_gpu.py
+  h_ed9443f8f568be 12,14-15,243-334
+tests/v1/platform/devices/cuda/test_cuda_device_ops.py
+  h_ed9443f8f568be 1-38
+tests/v1/platform/devices/cuda/test_cuda_event_ipc.py
+  h_ed9443f8f568be 1-51
+tests/v1/platform/devices/cuda/test_cuda_ipc_wrapper_serialization.py
+  h_ed9443f8f568be 1-353
+tests/v1/platform/devices/cuda/test_cuda_ops_parity.py
+  h_ed9443f8f568be 223-224
+tests/v1/platform/devices/cuda/test_event_ipc_ordering.py
+  h_ed9443f8f568be 94
+tests/v1/platform/devices/cuda/test_fused_rerope.py
+  h_ed9443f8f568be 8-9
+tests/v1/platform/devices/cuda/test_gpu_cache_context.py
+  h_ed9443f8f568be 22-24,183-192,593-610
+tests/v1/platform/devices/cuda/test_pinned_pool_registration_boundary.py
+  h_ed9443f8f568be 2,4-6,10-11,14,18-59,61-79
+tests/v1/platform/devices/cuda/test_raw_cuda_ipc_wrapper.py
+  h_ed9443f8f568be 1-39
+tests/v1/platform/devices/musa/staging_copy_utils.py
+  h_ed9443f8f568be 12-14
+tests/v1/platform/devices/musa/test_cachegen_musa.py
+  h_ed9443f8f568be 16
+tests/v1/platform/devices/musa/test_musa_device_ops.py
+  h_ed9443f8f568be 1-98
+tests/v1/platform/devices/musa/test_musa_engine_driven_transfer.py
+  h_ed9443f8f568be 2,4-8,15-28,30-43,45-49,51-62,66-102,104-107,110-123,126-133,135-136,139-178,180-183,186-199,201-212
+tests/v1/platform/devices/musa/test_musa_ipc_wire.py
+  h_ed9443f8f568be 1-20
+tests/v1/platform/devices/musa/test_musa_pin_memory.py
+  h_ed9443f8f568be 19
+tests/v1/platform/devices/musa/test_musa_staging_copy.py
+  h_ed9443f8f568be 17-19
+tests/v1/platform/devices/npu/test_npu_cache_context.py
+  h_ed9443f8f568be 13-15,22,27,149-150,212,222-265,309
+tests/v1/platform/devices/npu/test_npu_device_ops_ordering.py
+  h_ed9443f8f568be 2,5-7,18-19,21-29,31-36,91,98,101,106,109,112,117-118,121,124,126-131,133-134,137,140,142-144,146-159,161,163-164
+tests/v1/platform/devices/npu/test_npu_event_ipc.py
+  h_ed9443f8f568be 7-8,108-215
+tests/v1/platform/devices/npu/test_npu_event_ordering.py
+  h_ed9443f8f568be 14
+tests/v1/platform/devices/npu/test_npu_ipc_wrapper.py
+  h_ed9443f8f568be 20-21,219,223,226-227,257-262
+tests/v1/platform/devices/npu/test_npu_ops_plan_types.py
+  h_ed9443f8f568be 1-241
+tests/v1/platform/devices/npu/test_npu_torch_ops_fallback.py
+  h_ed9443f8f568be 20
+tests/v1/platform/devices/rbln/test_rbln_host_registration.py
+  h_ed9443f8f568be 2,5,8,12-70
+tests/v1/platform/devices/rbln/test_rbln_pin_memory.py
+  h_ed9443f8f568be 1-75
+tests/v1/platform/devices/rocm/test_rocm_event_ipc.py
+  h_ed9443f8f568be 1-189
+tests/v1/platform/devices/rocm/test_rocm_host_wait_ordering.py
+  h_ed9443f8f568be 1-106
+tests/v1/platform/devices/xpu/test_xpu_cache_context.py
+  h_ed9443f8f568be 1-128
+tests/v1/platform/devices/xpu/test_xpu_ipc_wire.py
+  h_ed9443f8f568be 2,4-7,11,15,17-63,66-115
+tests/v1/platform/devices/xpu/test_xpu_object_group_transfer.py
+  h_ed9443f8f568be 1-859
+tests/v1/platform/devices/xpu/test_xpu_stream_recorders.py
+  h_ed9443f8f568be 1-198
+tests/v1/platform/devices/xpu/test_xpu_tensor_from_ptr.py
+  h_ed9443f8f568be 1-372
+tests/v1/platform/test_device_plugins.py
+  h_ed9443f8f568be 6,9,11,16-18,95-205,224,227,231,584-645
+tests/v1/platform/test_native_block_transfer.py
+  h_ed9443f8f568be 26,145,183,194,208,227,245,277-287,297-307,333
+tests/v1/platform/test_stream.py
+  h_ed9443f8f568be 16,146-148
+tests/v1/platform/torch_ops/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/platform/torch_ops/test_torch_ops.py
+  h_ed9443f8f568be 3
+tests/v1/platform/torch_ops/test_torch_ops_blocked_scale.py
+  h_ed9443f8f568be 7
+tests/v1/platform/torch_ops/test_torch_ops_ipc.py
+  h_ed9443f8f568be 1-29
+tests/v1/server_common/plugin/test_runtime_plugin_launcher.py
+  h_ed9443f8f568be 15-17,52,63,65-67,78-79,101,128,130-132,150,152-154,172,174-176,197,208,226,231
+tests/v1/server_common/test_http_api_registry.py
+  h_ed9443f8f568be 25
+tests/v1/server_common/test_rpc_utils.py
+  h_ed9443f8f568be 1-23
+tests/v1/test_address_manager.py
+  h_ed9443f8f568be 1116-1201
+tests/v1/test_cache_identity.py
+  h_ed9443f8f568be 5,14,59-88,137-142
+tests/v1/test_engine_dtype.py
+  h_ed9443f8f568be 1-71
+tests/v1/test_memory_allocator_import_surface.py
+  h_ed9443f8f568be 42,47,61-62,64,72-73,85,88
+tests/v1/test_memory_management.py
+  h_ed9443f8f568be 10,20-34,309-359,553
+tests/v1/test_native_mem_alloc.py
+  h_ed9443f8f568be 1-55
+tests/v1/test_trtllm_integration.py
+  h_ed9443f8f568be 5-6
+tests/v1/transport/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/transport/grpc/__init__.py
+  h_ed9443f8f568be 1
+tests/v1/transport/test_tensor_wire.py
+  h_ed9443f8f568be 14
+tools/check_module_deps.py
+  h_ed9443f8f568be 1-406
+tools/ensure_rust.sh
+  h_ed9443f8f568be 1-165
+tools/module_deps.yaml
+  h_ed9443f8f568be 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "afe8fe3434317d3b17d3a7b8f25a4a5e26b88839",
+  "prompts": {},
+  "humans": {
+    "h_ed9443f8f568be": {
+      "author": "ChengRui <286040359@qq.com>"
+    }
+  }
+}
